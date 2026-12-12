@@ -190,12 +190,8 @@ Random-distribution implementations can differ between C++ standard libraries. E
 | `CITATION.cff` | Citation metadata for the software and accompanying paper |
 | `outputs/`, `build/` | Local generated results and binaries, ignored by Git |
 
-## 8. Put this code on GitHub
 
-Follow [the upload guide](docs/GITHUB_SETUP.md). Suggested repository name: **`aoi-unreliable-parallel-servers`**. Upload the extracted repository contents so this README is at the repository root.
 
 ## Citation and license
 
 Please cite the accompanying paper by **Aresh Dadlani, Muthukrishnan Senthil Kumar, Omid Ardakanian, and Ioanis Nikolaidis**, titled **Age of Information in Updating Systems With Unreliable Parallel Servers**. Citation metadata are in `CITATION.cff`. Add the final publication details when available.
-
-No software license has been selected in this package. Add the authors' chosen `LICENSE` file to the repository.
