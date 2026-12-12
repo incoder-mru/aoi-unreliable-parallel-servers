@@ -1,0 +1,3865 @@
+{
+  "metadata": {
+    "mu": 1.0,
+    "gamma": 0.7,
+    "betas_mc": [
+      0.0,
+      0.1,
+      0.3,
+      0.7
+    ],
+    "rho_mc": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "replications": 8,
+    "duration": 150000.0,
+    "warmup": 1000.0,
+    "seed_base": 20260829
+  },
+  "cases": {
+    "c=1|beta=0.000|rho=0.100": {
+      "c": 1,
+      "beta": 0.0,
+      "rho": 0.1,
+      "lambda": 0.1,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 20260829,
+          "average_aoi": 10.81816764063564,
+          "mean_paoi": 11.07613249205838
+        },
+        {
+          "replication": 1,
+          "seed": 20268748,
+          "average_aoi": 10.93858380765063,
+          "mean_paoi": 11.11224400648238
+        },
+        {
+          "replication": 2,
+          "seed": 20276667,
+          "average_aoi": 11.08562825890134,
+          "mean_paoi": 11.16507010969334
+        },
+        {
+          "replication": 3,
+          "seed": 20284586,
+          "average_aoi": 11.11857508489391,
+          "mean_paoi": 11.17823331707803
+        },
+        {
+          "replication": 4,
+          "seed": 20292505,
+          "average_aoi": 10.83529692862268,
+          "mean_paoi": 10.99515713027943
+        },
+        {
+          "replication": 5,
+          "seed": 20300424,
+          "average_aoi": 10.87731266527628,
+          "mean_paoi": 10.99219708620418
+        },
+        {
+          "replication": 6,
+          "seed": 20308343,
+          "average_aoi": 10.94658830471751,
+          "mean_paoi": 11.03183523582643
+        },
+        {
+          "replication": 7,
+          "seed": 20316262,
+          "average_aoi": 10.98722086149304,
+          "mean_paoi": 11.09864047163536
+        }
+      ],
+      "average_aoi": {
+        "estimate": 10.95092169402388,
+        "half_width_95": 0.09166495916826778
+      },
+      "mean_paoi": {
+        "estimate": 11.08118873115719,
+        "half_width_95": 0.05954056667424093
+      }
+    },
+    "c=1|beta=0.000|rho=0.300": {
+      "c": 1,
+      "beta": 0.0,
+      "rho": 0.3,
+      "lambda": 0.3,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 21260832,
+          "average_aoi": 4.481520587811944,
+          "mean_paoi": 4.772164087058505
+        },
+        {
+          "replication": 1,
+          "seed": 21268751,
+          "average_aoi": 4.441060289878988,
+          "mean_paoi": 4.767208551087608
+        },
+        {
+          "replication": 2,
+          "seed": 21276670,
+          "average_aoi": 4.450573942017414,
+          "mean_paoi": 4.750313667516151
+        },
+        {
+          "replication": 3,
+          "seed": 21284589,
+          "average_aoi": 4.48840001617376,
+          "mean_paoi": 4.779533380500425
+        },
+        {
+          "replication": 4,
+          "seed": 21292508,
+          "average_aoi": 4.419122795395571,
+          "mean_paoi": 4.707909268206222
+        },
+        {
+          "replication": 5,
+          "seed": 21300427,
+          "average_aoi": 4.457915351575217,
+          "mean_paoi": 4.766510684650333
+        },
+        {
+          "replication": 6,
+          "seed": 21308346,
+          "average_aoi": 4.479723711698493,
+          "mean_paoi": 4.766677216562418
+        },
+        {
+          "replication": 7,
+          "seed": 21316265,
+          "average_aoi": 4.494626715374677,
+          "mean_paoi": 4.783534194215067
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.464117926240758,
+        "half_width_95": 0.021994381297021644
+      },
+      "mean_paoi": {
+        "estimate": 4.761731381224591,
+        "half_width_95": 0.01999871097197173
+      }
+    },
+    "c=1|beta=0.000|rho=0.500": {
+      "c": 1,
+      "beta": 0.0,
+      "rho": 0.5,
+      "lambda": 0.5,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 22260835,
+          "average_aoi": 3.490901491376002,
+          "mean_paoi": 3.981393077751983
+        },
+        {
+          "replication": 1,
+          "seed": 22268754,
+          "average_aoi": 3.487890091563302,
+          "mean_paoi": 3.974815864425318
+        },
+        {
+          "replication": 2,
+          "seed": 22276673,
+          "average_aoi": 3.526483810396842,
+          "mean_paoi": 4.017158927260559
+        },
+        {
+          "replication": 3,
+          "seed": 22284592,
+          "average_aoi": 3.52491644625262,
+          "mean_paoi": 4.054815455949464
+        },
+        {
+          "replication": 4,
+          "seed": 22292511,
+          "average_aoi": 3.502747018684235,
+          "mean_paoi": 3.983025991194995
+        },
+        {
+          "replication": 5,
+          "seed": 22300430,
+          "average_aoi": 3.490544656570691,
+          "mean_paoi": 3.971028111769817
+        },
+        {
+          "replication": 6,
+          "seed": 22308349,
+          "average_aoi": 3.498502387254999,
+          "mean_paoi": 3.998639833000324
+        },
+        {
+          "replication": 7,
+          "seed": 22316268,
+          "average_aoi": 3.493836703282358,
+          "mean_paoi": 3.978060791519332
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.5019778256726313,
+        "half_width_95": 0.012864708517918745
+      },
+      "mean_paoi": {
+        "estimate": 3.9948672566089742,
+        "half_width_95": 0.023813553711480317
+      }
+    },
+    "c=1|beta=0.000|rho=0.700": {
+      "c": 1,
+      "beta": 0.0,
+      "rho": 0.7,
+      "lambda": 0.7,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 23260838,
+          "average_aoi": 4.024934819244949,
+          "mean_paoi": 4.713506401321235
+        },
+        {
+          "replication": 1,
+          "seed": 23268757,
+          "average_aoi": 4.08833361469859,
+          "mean_paoi": 4.810965083649135
+        },
+        {
+          "replication": 2,
+          "seed": 23276676,
+          "average_aoi": 4.062320389232045,
+          "mean_paoi": 4.753448483215655
+        },
+        {
+          "replication": 3,
+          "seed": 23284595,
+          "average_aoi": 3.972093575469663,
+          "mean_paoi": 4.662047528373015
+        },
+        {
+          "replication": 4,
+          "seed": 23292514,
+          "average_aoi": 4.090553788202085,
+          "mean_paoi": 4.80064054934572
+        },
+        {
+          "replication": 5,
+          "seed": 23300433,
+          "average_aoi": 4.007973961650065,
+          "mean_paoi": 4.696765605950026
+        },
+        {
+          "replication": 6,
+          "seed": 23308352,
+          "average_aoi": 4.042989458630013,
+          "mean_paoi": 4.749782796475968
+        },
+        {
+          "replication": 7,
+          "seed": 23316271,
+          "average_aoi": 3.99797959024257,
+          "mean_paoi": 4.690024865419513
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.0358973996712475,
+        "half_width_95": 0.03588069498307563
+      },
+      "mean_paoi": {
+        "estimate": 4.734647664218784,
+        "half_width_95": 0.04458198058097809
+      }
+    },
+    "c=1|beta=0.000|rho=0.900": {
+      "c": 1,
+      "beta": 0.0,
+      "rho": 0.9,
+      "lambda": 0.9,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 24260841,
+          "average_aoi": 10.6045334529242,
+          "mean_paoi": 11.53049307211432
+        },
+        {
+          "replication": 1,
+          "seed": 24268760,
+          "average_aoi": 9.776339244567604,
+          "mean_paoi": 10.64210354922436
+        },
+        {
+          "replication": 2,
+          "seed": 24276679,
+          "average_aoi": 9.810493170155045,
+          "mean_paoi": 10.64648367349094
+        },
+        {
+          "replication": 3,
+          "seed": 24284598,
+          "average_aoi": 10.16181123129705,
+          "mean_paoi": 11.06139603846735
+        },
+        {
+          "replication": 4,
+          "seed": 24292517,
+          "average_aoi": 10.66238492786725,
+          "mean_paoi": 11.57371296777427
+        },
+        {
+          "replication": 5,
+          "seed": 24300436,
+          "average_aoi": 10.24887444938541,
+          "mean_paoi": 11.12593581330975
+        },
+        {
+          "replication": 6,
+          "seed": 24308355,
+          "average_aoi": 10.45172288134625,
+          "mean_paoi": 11.35309948177887
+        },
+        {
+          "replication": 7,
+          "seed": 24316274,
+          "average_aoi": 10.4706213496444,
+          "mean_paoi": 11.41098176415578
+        }
+      ],
+      "average_aoi": {
+        "estimate": 10.273347588398401,
+        "half_width_95": 0.2836950159229437
+      },
+      "mean_paoi": {
+        "estimate": 11.168025795039455,
+        "half_width_95": 0.30814510039815235
+      }
+    },
+    "c=2|beta=0.000|rho=0.100": {
+      "c": 2,
+      "beta": 0.0,
+      "rho": 0.1,
+      "lambda": 0.2,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 25260844,
+          "average_aoi": 5.884422047495664,
+          "mean_paoi": 6.298640653481112
+        },
+        {
+          "replication": 1,
+          "seed": 25268763,
+          "average_aoi": 5.948362266392459,
+          "mean_paoi": 6.337359482633258
+        },
+        {
+          "replication": 2,
+          "seed": 25276682,
+          "average_aoi": 5.930898208264495,
+          "mean_paoi": 6.321548350909715
+        },
+        {
+          "replication": 3,
+          "seed": 25284601,
+          "average_aoi": 5.93071388596606,
+          "mean_paoi": 6.327128171415339
+        },
+        {
+          "replication": 4,
+          "seed": 25292520,
+          "average_aoi": 5.857308982317917,
+          "mean_paoi": 6.283044136806163
+        },
+        {
+          "replication": 5,
+          "seed": 25300439,
+          "average_aoi": 5.945509375554923,
+          "mean_paoi": 6.36877335479603
+        },
+        {
+          "replication": 6,
+          "seed": 25308358,
+          "average_aoi": 5.95767951801965,
+          "mean_paoi": 6.370544151161528
+        },
+        {
+          "replication": 7,
+          "seed": 25316277,
+          "average_aoi": 5.855954274363386,
+          "mean_paoi": 6.315683158676036
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.91385606979682,
+        "half_width_95": 0.03476462546362467
+      },
+      "mean_paoi": {
+        "estimate": 6.3278401824848975,
+        "half_width_95": 0.025742611347177778
+      }
+    },
+    "c=2|beta=0.000|rho=0.300": {
+      "c": 2,
+      "beta": 0.0,
+      "rho": 0.3,
+      "lambda": 0.6,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 26260847,
+          "average_aoi": 2.501629077225169,
+          "mean_paoi": 2.839769371062266
+        },
+        {
+          "replication": 1,
+          "seed": 26268766,
+          "average_aoi": 2.515330745253106,
+          "mean_paoi": 2.846541684383077
+        },
+        {
+          "replication": 2,
+          "seed": 26276685,
+          "average_aoi": 2.517953268203412,
+          "mean_paoi": 2.844273400634805
+        },
+        {
+          "replication": 3,
+          "seed": 26284604,
+          "average_aoi": 2.512133966836489,
+          "mean_paoi": 2.846336669838126
+        },
+        {
+          "replication": 4,
+          "seed": 26292523,
+          "average_aoi": 2.516707410384249,
+          "mean_paoi": 2.85811629184537
+        },
+        {
+          "replication": 5,
+          "seed": 26300442,
+          "average_aoi": 2.516392768046412,
+          "mean_paoi": 2.856920556246198
+        },
+        {
+          "replication": 6,
+          "seed": 26308361,
+          "average_aoi": 2.512717717966226,
+          "mean_paoi": 2.845487449213583
+        },
+        {
+          "replication": 7,
+          "seed": 26316280,
+          "average_aoi": 2.523730764962838,
+          "mean_paoi": 2.850504053560321
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.5145744648597375,
+        "half_width_95": 0.005293767648786881
+      },
+      "mean_paoi": {
+        "estimate": 2.848493684597968,
+        "half_width_95": 0.005278702865006557
+      }
+    },
+    "c=2|beta=0.000|rho=0.500": {
+      "c": 2,
+      "beta": 0.0,
+      "rho": 0.5,
+      "lambda": 1.0,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 27260850,
+          "average_aoi": 1.944966889516091,
+          "mean_paoi": 2.294451330989522
+        },
+        {
+          "replication": 1,
+          "seed": 27268769,
+          "average_aoi": 1.943723825089017,
+          "mean_paoi": 2.29086578690336
+        },
+        {
+          "replication": 2,
+          "seed": 27276688,
+          "average_aoi": 1.943175042930405,
+          "mean_paoi": 2.293263073589648
+        },
+        {
+          "replication": 3,
+          "seed": 27284607,
+          "average_aoi": 1.940485281571849,
+          "mean_paoi": 2.285931011330886
+        },
+        {
+          "replication": 4,
+          "seed": 27292526,
+          "average_aoi": 1.951255067817853,
+          "mean_paoi": 2.297996018096399
+        },
+        {
+          "replication": 5,
+          "seed": 27300445,
+          "average_aoi": 1.934227000450703,
+          "mean_paoi": 2.27911057129035
+        },
+        {
+          "replication": 6,
+          "seed": 27308364,
+          "average_aoi": 1.943444255284479,
+          "mean_paoi": 2.285284704558393
+        },
+        {
+          "replication": 7,
+          "seed": 27316283,
+          "average_aoi": 1.934914705568552,
+          "mean_paoi": 2.282245264259854
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.9420240085286187,
+        "half_width_95": 0.0046204009058077415
+      },
+      "mean_paoi": {
+        "estimate": 2.2886434701273015,
+        "half_width_95": 0.005454152298263759
+      }
+    },
+    "c=2|beta=0.000|rho=0.700": {
+      "c": 2,
+      "beta": 0.0,
+      "rho": 0.7,
+      "lambda": 1.4,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 28260853,
+          "average_aoi": 2.158823137273976,
+          "mean_paoi": 2.569529526080687
+        },
+        {
+          "replication": 1,
+          "seed": 28268772,
+          "average_aoi": 2.179901113727653,
+          "mean_paoi": 2.590333391051084
+        },
+        {
+          "replication": 2,
+          "seed": 28276691,
+          "average_aoi": 2.17158479757621,
+          "mean_paoi": 2.584197074487542
+        },
+        {
+          "replication": 3,
+          "seed": 28284610,
+          "average_aoi": 2.14072856191157,
+          "mean_paoi": 2.548082938499126
+        },
+        {
+          "replication": 4,
+          "seed": 28292529,
+          "average_aoi": 2.118172914936594,
+          "mean_paoi": 2.525535226139659
+        },
+        {
+          "replication": 5,
+          "seed": 28300448,
+          "average_aoi": 2.162828870658854,
+          "mean_paoi": 2.573599713096245
+        },
+        {
+          "replication": 6,
+          "seed": 28308367,
+          "average_aoi": 2.117282914493525,
+          "mean_paoi": 2.517053042942254
+        },
+        {
+          "replication": 7,
+          "seed": 28316286,
+          "average_aoi": 2.138569506927318,
+          "mean_paoi": 2.548178317621069
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.1484864771882126,
+        "half_width_95": 0.01969298576901161
+      },
+      "mean_paoi": {
+        "estimate": 2.557063653739708,
+        "half_width_95": 0.022402576037740415
+      }
+    },
+    "c=2|beta=0.000|rho=0.900": {
+      "c": 2,
+      "beta": 0.0,
+      "rho": 0.9,
+      "lambda": 1.8,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 29260856,
+          "average_aoi": 5.134149421256596,
+          "mean_paoi": 5.635478810288069
+        },
+        {
+          "replication": 1,
+          "seed": 29268775,
+          "average_aoi": 5.234038623331798,
+          "mean_paoi": 5.732903347660079
+        },
+        {
+          "replication": 2,
+          "seed": 29276694,
+          "average_aoi": 5.393499850676247,
+          "mean_paoi": 5.898086728389063
+        },
+        {
+          "replication": 3,
+          "seed": 29284613,
+          "average_aoi": 5.234944485345912,
+          "mean_paoi": 5.741737238351813
+        },
+        {
+          "replication": 4,
+          "seed": 29292532,
+          "average_aoi": 5.232516969454048,
+          "mean_paoi": 5.742916805450899
+        },
+        {
+          "replication": 5,
+          "seed": 29300451,
+          "average_aoi": 4.891185639436874,
+          "mean_paoi": 5.378721515862399
+        },
+        {
+          "replication": 6,
+          "seed": 29308370,
+          "average_aoi": 5.15084898898123,
+          "mean_paoi": 5.652298539367517
+        },
+        {
+          "replication": 7,
+          "seed": 29316289,
+          "average_aoi": 5.192470564553521,
+          "mean_paoi": 5.696471668923743
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.182956817879528,
+        "half_width_95": 0.11853933218056181
+      },
+      "mean_paoi": {
+        "estimate": 5.6848268317866975,
+        "half_width_95": 0.12308616284528406
+      }
+    },
+    "c=3|beta=0.000|rho=0.100": {
+      "c": 3,
+      "beta": 0.0,
+      "rho": 0.1,
+      "lambda": 0.30000000000000004,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 30260859,
+          "average_aoi": 4.22178161696414,
+          "mean_paoi": 4.618775136498358
+        },
+        {
+          "replication": 1,
+          "seed": 30268778,
+          "average_aoi": 4.214805753704073,
+          "mean_paoi": 4.606428960244732
+        },
+        {
+          "replication": 2,
+          "seed": 30276697,
+          "average_aoi": 4.207726851871834,
+          "mean_paoi": 4.608695870124453
+        },
+        {
+          "replication": 3,
+          "seed": 30284616,
+          "average_aoi": 4.188927429139972,
+          "mean_paoi": 4.604219615720796
+        },
+        {
+          "replication": 4,
+          "seed": 30292535,
+          "average_aoi": 4.261576056646057,
+          "mean_paoi": 4.621877571525631
+        },
+        {
+          "replication": 5,
+          "seed": 30300454,
+          "average_aoi": 4.201270481968524,
+          "mean_paoi": 4.633611256073872
+        },
+        {
+          "replication": 6,
+          "seed": 30308373,
+          "average_aoi": 4.208627020569373,
+          "mean_paoi": 4.587626414257578
+        },
+        {
+          "replication": 7,
+          "seed": 30316292,
+          "average_aoi": 4.168975690267379,
+          "mean_paoi": 4.582972097452844
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.209211362641419,
+        "half_width_95": 0.022404558057809203
+      },
+      "mean_paoi": {
+        "estimate": 4.608025865237282,
+        "half_width_95": 0.014213564867696146
+      }
+    },
+    "c=3|beta=0.000|rho=0.300": {
+      "c": 3,
+      "beta": 0.0,
+      "rho": 0.3,
+      "lambda": 0.8999999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 31260862,
+          "average_aoi": 1.854585182993126,
+          "mean_paoi": 2.160806002532523
+        },
+        {
+          "replication": 1,
+          "seed": 31268781,
+          "average_aoi": 1.86480558073841,
+          "mean_paoi": 2.163315541950354
+        },
+        {
+          "replication": 2,
+          "seed": 31276700,
+          "average_aoi": 1.864965703007202,
+          "mean_paoi": 2.165191341569277
+        },
+        {
+          "replication": 3,
+          "seed": 31284619,
+          "average_aoi": 1.877157240892051,
+          "mean_paoi": 2.175698917498623
+        },
+        {
+          "replication": 4,
+          "seed": 31292538,
+          "average_aoi": 1.86894307329311,
+          "mean_paoi": 2.170427450611925
+        },
+        {
+          "replication": 5,
+          "seed": 31300457,
+          "average_aoi": 1.866177851098006,
+          "mean_paoi": 2.172087486789065
+        },
+        {
+          "replication": 6,
+          "seed": 31308376,
+          "average_aoi": 1.856888726359696,
+          "mean_paoi": 2.164418384975564
+        },
+        {
+          "replication": 7,
+          "seed": 31316295,
+          "average_aoi": 1.858003479872065,
+          "mean_paoi": 2.162591576708863
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.8639408547817085,
+        "half_width_95": 0.0061516825848429305
+      },
+      "mean_paoi": {
+        "estimate": 2.166817087829524,
+        "half_width_95": 0.0044050841815869
+      }
+    },
+    "c=3|beta=0.000|rho=0.500": {
+      "c": 3,
+      "beta": 0.0,
+      "rho": 0.5,
+      "lambda": 1.5,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 32260865,
+          "average_aoi": 1.418977293117727,
+          "mean_paoi": 1.696091376068744
+        },
+        {
+          "replication": 1,
+          "seed": 32268784,
+          "average_aoi": 1.422148213662405,
+          "mean_paoi": 1.699895869105278
+        },
+        {
+          "replication": 2,
+          "seed": 32276703,
+          "average_aoi": 1.419072893333156,
+          "mean_paoi": 1.694114615201912
+        },
+        {
+          "replication": 3,
+          "seed": 32284622,
+          "average_aoi": 1.420017310849736,
+          "mean_paoi": 1.697208211110374
+        },
+        {
+          "replication": 4,
+          "seed": 32292541,
+          "average_aoi": 1.419741438146176,
+          "mean_paoi": 1.696255136276849
+        },
+        {
+          "replication": 5,
+          "seed": 32300460,
+          "average_aoi": 1.420846413468163,
+          "mean_paoi": 1.699913693156696
+        },
+        {
+          "replication": 6,
+          "seed": 32308379,
+          "average_aoi": 1.421769398779698,
+          "mean_paoi": 1.697177678571465
+        },
+        {
+          "replication": 7,
+          "seed": 32316298,
+          "average_aoi": 1.424696684702438,
+          "mean_paoi": 1.703463149242805
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.4209087057574374,
+        "half_width_95": 0.001607730174713227
+      },
+      "mean_paoi": {
+        "estimate": 1.6980149660917654,
+        "half_width_95": 0.0024514400739012775
+      }
+    },
+    "c=3|beta=0.000|rho=0.700": {
+      "c": 3,
+      "beta": 0.0,
+      "rho": 0.7,
+      "lambda": 2.0999999999999996,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 33260868,
+          "average_aoi": 1.500812837353637,
+          "mean_paoi": 1.799389911698707
+        },
+        {
+          "replication": 1,
+          "seed": 33268787,
+          "average_aoi": 1.507308518934458,
+          "mean_paoi": 1.809007906538803
+        },
+        {
+          "replication": 2,
+          "seed": 33276706,
+          "average_aoi": 1.495309273324595,
+          "mean_paoi": 1.796576596672297
+        },
+        {
+          "replication": 3,
+          "seed": 33284625,
+          "average_aoi": 1.498395865922043,
+          "mean_paoi": 1.800854884317056
+        },
+        {
+          "replication": 4,
+          "seed": 33292544,
+          "average_aoi": 1.511534631730472,
+          "mean_paoi": 1.815385331341019
+        },
+        {
+          "replication": 5,
+          "seed": 33300463,
+          "average_aoi": 1.510197743552219,
+          "mean_paoi": 1.813295644414507
+        },
+        {
+          "replication": 6,
+          "seed": 33308382,
+          "average_aoi": 1.497341590267688,
+          "mean_paoi": 1.796172345243815
+        },
+        {
+          "replication": 7,
+          "seed": 33316301,
+          "average_aoi": 1.496702061385826,
+          "mean_paoi": 1.798158575544327
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.5022003153088672,
+        "half_width_95": 0.0054263716267294124
+      },
+      "mean_paoi": {
+        "estimate": 1.8036051494713163,
+        "half_width_95": 0.006487441162741556
+      }
+    },
+    "c=3|beta=0.000|rho=0.900": {
+      "c": 3,
+      "beta": 0.0,
+      "rho": 0.9,
+      "lambda": 2.7,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 34260871,
+          "average_aoi": 3.383413205206939,
+          "mean_paoi": 3.738862849289144
+        },
+        {
+          "replication": 1,
+          "seed": 34268790,
+          "average_aoi": 3.464253706256224,
+          "mean_paoi": 3.826697121626452
+        },
+        {
+          "replication": 2,
+          "seed": 34276709,
+          "average_aoi": 3.568211856594668,
+          "mean_paoi": 3.92826218026836
+        },
+        {
+          "replication": 3,
+          "seed": 34284628,
+          "average_aoi": 3.470538332801794,
+          "mean_paoi": 3.83268720344784
+        },
+        {
+          "replication": 4,
+          "seed": 34292547,
+          "average_aoi": 3.421370233426605,
+          "mean_paoi": 3.782148505494775
+        },
+        {
+          "replication": 5,
+          "seed": 34300466,
+          "average_aoi": 3.381766840701151,
+          "mean_paoi": 3.737956524576712
+        },
+        {
+          "replication": 6,
+          "seed": 34308385,
+          "average_aoi": 3.535547559610972,
+          "mean_paoi": 3.899497642030433
+        },
+        {
+          "replication": 7,
+          "seed": 34316304,
+          "average_aoi": 3.530694954767789,
+          "mean_paoi": 3.892266246422131
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.469474586170768,
+        "half_width_95": 0.05937199016297775
+      },
+      "mean_paoi": {
+        "estimate": 3.829797284144481,
+        "half_width_95": 0.06114803574552275
+      }
+    },
+    "c=1|beta=0.100|rho=0.100": {
+      "c": 1,
+      "beta": 0.1,
+      "rho": 0.1,
+      "lambda": 0.08750000000000001,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 35260874,
+          "average_aoi": 12.67415075953584,
+          "mean_paoi": 12.79930147057026
+        },
+        {
+          "replication": 1,
+          "seed": 35268793,
+          "average_aoi": 12.67905183591019,
+          "mean_paoi": 12.78565183456319
+        },
+        {
+          "replication": 2,
+          "seed": 35276712,
+          "average_aoi": 12.86021210334566,
+          "mean_paoi": 13.05511875855695
+        },
+        {
+          "replication": 3,
+          "seed": 35284631,
+          "average_aoi": 12.90890521407048,
+          "mean_paoi": 12.86464298845786
+        },
+        {
+          "replication": 4,
+          "seed": 35292550,
+          "average_aoi": 12.76480199437877,
+          "mean_paoi": 12.78772570256925
+        },
+        {
+          "replication": 5,
+          "seed": 35300469,
+          "average_aoi": 12.88531729264438,
+          "mean_paoi": 12.94357303496695
+        },
+        {
+          "replication": 6,
+          "seed": 35308388,
+          "average_aoi": 12.87329128712111,
+          "mean_paoi": 12.83559432854899
+        },
+        {
+          "replication": 7,
+          "seed": 35316307,
+          "average_aoi": 12.69248882249556,
+          "mean_paoi": 12.91604171297064
+        }
+      ],
+      "average_aoi": {
+        "estimate": 12.79227741368775,
+        "half_width_95": 0.0841517201436971
+      },
+      "mean_paoi": {
+        "estimate": 12.873456228900512,
+        "half_width_95": 0.07855332220984652
+      }
+    },
+    "c=1|beta=0.100|rho=0.300": {
+      "c": 1,
+      "beta": 0.1,
+      "rho": 0.3,
+      "lambda": 0.2625,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 36260877,
+          "average_aoi": 5.353065050420269,
+          "mean_paoi": 5.737746029103986
+        },
+        {
+          "replication": 1,
+          "seed": 36268796,
+          "average_aoi": 5.344716021116977,
+          "mean_paoi": 5.727546213670902
+        },
+        {
+          "replication": 2,
+          "seed": 36276715,
+          "average_aoi": 5.362588693614534,
+          "mean_paoi": 5.709592663041417
+        },
+        {
+          "replication": 3,
+          "seed": 36284634,
+          "average_aoi": 5.343356113785095,
+          "mean_paoi": 5.678077038512412
+        },
+        {
+          "replication": 4,
+          "seed": 36292553,
+          "average_aoi": 5.328704821423934,
+          "mean_paoi": 5.703847694142809
+        },
+        {
+          "replication": 5,
+          "seed": 36300472,
+          "average_aoi": 5.371596310917489,
+          "mean_paoi": 5.736961933005865
+        },
+        {
+          "replication": 6,
+          "seed": 36308391,
+          "average_aoi": 5.329346207807117,
+          "mean_paoi": 5.701374252861112
+        },
+        {
+          "replication": 7,
+          "seed": 36316310,
+          "average_aoi": 5.328489456714341,
+          "mean_paoi": 5.702961234471954
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.345232834474969,
+        "half_width_95": 0.013654452274551062
+      },
+      "mean_paoi": {
+        "estimate": 5.712263382351307,
+        "half_width_95": 0.017147061836633726
+      }
+    },
+    "c=1|beta=0.100|rho=0.500": {
+      "c": 1,
+      "beta": 0.1,
+      "rho": 0.5,
+      "lambda": 0.4375,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 37260880,
+          "average_aoi": 4.331768959322467,
+          "mean_paoi": 4.928391753071407
+        },
+        {
+          "replication": 1,
+          "seed": 37268799,
+          "average_aoi": 4.325641298911452,
+          "mean_paoi": 4.937433978198183
+        },
+        {
+          "replication": 2,
+          "seed": 37276718,
+          "average_aoi": 4.319280439568337,
+          "mean_paoi": 4.914979252972586
+        },
+        {
+          "replication": 3,
+          "seed": 37284637,
+          "average_aoi": 4.340291463086958,
+          "mean_paoi": 4.936298995259435
+        },
+        {
+          "replication": 4,
+          "seed": 37292556,
+          "average_aoi": 4.326678067611563,
+          "mean_paoi": 4.90241210026506
+        },
+        {
+          "replication": 5,
+          "seed": 37300475,
+          "average_aoi": 4.322682400446957,
+          "mean_paoi": 4.92236182484768
+        },
+        {
+          "replication": 6,
+          "seed": 37308394,
+          "average_aoi": 4.336842264432134,
+          "mean_paoi": 4.941373511072037
+        },
+        {
+          "replication": 7,
+          "seed": 37316313,
+          "average_aoi": 4.311678775046866,
+          "mean_paoi": 4.912191585334489
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.326857958553342,
+        "half_width_95": 0.007810918584271159
+      },
+      "mean_paoi": {
+        "estimate": 4.92443037512761,
+        "half_width_95": 0.011570943853208424
+      }
+    },
+    "c=1|beta=0.100|rho=0.700": {
+      "c": 1,
+      "beta": 0.1,
+      "rho": 0.7,
+      "lambda": 0.6124999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 38260883,
+          "average_aoi": 5.283465084554757,
+          "mean_paoi": 6.117509709052324
+        },
+        {
+          "replication": 1,
+          "seed": 38268802,
+          "average_aoi": 5.098470316471932,
+          "mean_paoi": 5.880831283718763
+        },
+        {
+          "replication": 2,
+          "seed": 38276721,
+          "average_aoi": 5.225774172873941,
+          "mean_paoi": 6.04229593853173
+        },
+        {
+          "replication": 3,
+          "seed": 38284640,
+          "average_aoi": 5.266321021936802,
+          "mean_paoi": 6.0981658245133
+        },
+        {
+          "replication": 4,
+          "seed": 38292559,
+          "average_aoi": 5.263567971902997,
+          "mean_paoi": 6.108456596721174
+        },
+        {
+          "replication": 5,
+          "seed": 38300478,
+          "average_aoi": 5.133545123796257,
+          "mean_paoi": 5.924842720159452
+        },
+        {
+          "replication": 6,
+          "seed": 38308397,
+          "average_aoi": 5.373426612061871,
+          "mean_paoi": 6.221182484648098
+        },
+        {
+          "replication": 7,
+          "seed": 38316316,
+          "average_aoi": 5.207141243966829,
+          "mean_paoi": 6.021074466206581
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.231463943445673,
+        "half_width_95": 0.07274725140763964
+      },
+      "mean_paoi": {
+        "estimate": 6.0517948779439275,
+        "half_width_95": 0.09198986957371454
+      }
+    },
+    "c=1|beta=0.100|rho=0.900": {
+      "c": 1,
+      "beta": 0.1,
+      "rho": 0.9,
+      "lambda": 0.7875,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 39260886,
+          "average_aoi": 14.00631360795762,
+          "mean_paoi": 15.06128496615839
+        },
+        {
+          "replication": 1,
+          "seed": 39268805,
+          "average_aoi": 11.80899653205352,
+          "mean_paoi": 12.76623198979859
+        },
+        {
+          "replication": 2,
+          "seed": 39276724,
+          "average_aoi": 13.30446440067311,
+          "mean_paoi": 14.29334752361644
+        },
+        {
+          "replication": 3,
+          "seed": 39284643,
+          "average_aoi": 13.83156647916627,
+          "mean_paoi": 14.8462419148686
+        },
+        {
+          "replication": 4,
+          "seed": 39292562,
+          "average_aoi": 12.75629601138781,
+          "mean_paoi": 13.79972574937568
+        },
+        {
+          "replication": 5,
+          "seed": 39300481,
+          "average_aoi": 14.36126784511178,
+          "mean_paoi": 15.49505652451354
+        },
+        {
+          "replication": 6,
+          "seed": 39308400,
+          "average_aoi": 12.24347756144734,
+          "mean_paoi": 13.26941814734758
+        },
+        {
+          "replication": 7,
+          "seed": 39316319,
+          "average_aoi": 12.92614593149359,
+          "mean_paoi": 13.90970831455733
+        }
+      ],
+      "average_aoi": {
+        "estimate": 13.154816046161379,
+        "half_width_95": 0.7419848715040022
+      },
+      "mean_paoi": {
+        "estimate": 14.180126891279517,
+        "half_width_95": 0.7745419510069473
+      }
+    },
+    "c=2|beta=0.100|rho=0.100": {
+      "c": 2,
+      "beta": 0.1,
+      "rho": 0.1,
+      "lambda": 0.17500000000000002,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 40260889,
+          "average_aoi": 6.7309203844605,
+          "mean_paoi": 7.103226168444872
+        },
+        {
+          "replication": 1,
+          "seed": 40268808,
+          "average_aoi": 6.790472975611623,
+          "mean_paoi": 7.150239834207746
+        },
+        {
+          "replication": 2,
+          "seed": 40276727,
+          "average_aoi": 6.671038377280854,
+          "mean_paoi": 7.050773865374762
+        },
+        {
+          "replication": 3,
+          "seed": 40284646,
+          "average_aoi": 6.697791245898689,
+          "mean_paoi": 7.042166348118376
+        },
+        {
+          "replication": 4,
+          "seed": 40292565,
+          "average_aoi": 6.620393373492734,
+          "mean_paoi": 7.059222259862704
+        },
+        {
+          "replication": 5,
+          "seed": 40300484,
+          "average_aoi": 6.679757721313485,
+          "mean_paoi": 7.052786258258847
+        },
+        {
+          "replication": 6,
+          "seed": 40308403,
+          "average_aoi": 6.564241885047132,
+          "mean_paoi": 6.990050045804399
+        },
+        {
+          "replication": 7,
+          "seed": 40316322,
+          "average_aoi": 6.669847756938345,
+          "mean_paoi": 7.0243896963726
+        }
+      ],
+      "average_aoi": {
+        "estimate": 6.67805796500542,
+        "half_width_95": 0.056719171078436145
+      },
+      "mean_paoi": {
+        "estimate": 7.059106809555538,
+        "half_width_95": 0.040739238445359344
+      }
+    },
+    "c=2|beta=0.100|rho=0.300": {
+      "c": 2,
+      "beta": 0.1,
+      "rho": 0.3,
+      "lambda": 0.525,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 41260892,
+          "average_aoi": 2.865985768731327,
+          "mean_paoi": 3.230810443789423
+        },
+        {
+          "replication": 1,
+          "seed": 41268811,
+          "average_aoi": 2.870562707170103,
+          "mean_paoi": 3.233536721280905
+        },
+        {
+          "replication": 2,
+          "seed": 41276730,
+          "average_aoi": 2.843408955623887,
+          "mean_paoi": 3.217202707911736
+        },
+        {
+          "replication": 3,
+          "seed": 41284649,
+          "average_aoi": 2.883950182268893,
+          "mean_paoi": 3.237584432229678
+        },
+        {
+          "replication": 4,
+          "seed": 41292568,
+          "average_aoi": 2.868544409399487,
+          "mean_paoi": 3.225163610353103
+        },
+        {
+          "replication": 5,
+          "seed": 41300487,
+          "average_aoi": 2.882588404440241,
+          "mean_paoi": 3.238909159653214
+        },
+        {
+          "replication": 6,
+          "seed": 41308406,
+          "average_aoi": 2.863842053748265,
+          "mean_paoi": 3.226145743618799
+        },
+        {
+          "replication": 7,
+          "seed": 41316325,
+          "average_aoi": 2.874123305544599,
+          "mean_paoi": 3.234122676352856
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.8691257233658503,
+        "half_width_95": 0.010610342854387262
+      },
+      "mean_paoi": {
+        "estimate": 3.2304344368987143,
+        "half_width_95": 0.006058084177798657
+      }
+    },
+    "c=2|beta=0.100|rho=0.500": {
+      "c": 2,
+      "beta": 0.1,
+      "rho": 0.5,
+      "lambda": 0.875,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 42260895,
+          "average_aoi": 2.289618968445347,
+          "mean_paoi": 2.683172026989735
+        },
+        {
+          "replication": 1,
+          "seed": 42268814,
+          "average_aoi": 2.291622695364064,
+          "mean_paoi": 2.698893386036448
+        },
+        {
+          "replication": 2,
+          "seed": 42276733,
+          "average_aoi": 2.292592950956892,
+          "mean_paoi": 2.69296640127527
+        },
+        {
+          "replication": 3,
+          "seed": 42284652,
+          "average_aoi": 2.291315908854346,
+          "mean_paoi": 2.686578404913564
+        },
+        {
+          "replication": 4,
+          "seed": 42292571,
+          "average_aoi": 2.298379886207731,
+          "mean_paoi": 2.696375853724616
+        },
+        {
+          "replication": 5,
+          "seed": 42300490,
+          "average_aoi": 2.300336309208832,
+          "mean_paoi": 2.698118733199678
+        },
+        {
+          "replication": 6,
+          "seed": 42308409,
+          "average_aoi": 2.303968854933124,
+          "mean_paoi": 2.70196000630718
+        },
+        {
+          "replication": 7,
+          "seed": 42316328,
+          "average_aoi": 2.276122642479923,
+          "mean_paoi": 2.662471020977332
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.2929947770562826,
+        "half_width_95": 0.007095671048305913
+      },
+      "mean_paoi": {
+        "estimate": 2.6900669791779777,
+        "half_width_95": 0.010732541491887498
+      }
+    },
+    "c=2|beta=0.100|rho=0.700": {
+      "c": 2,
+      "beta": 0.1,
+      "rho": 0.7,
+      "lambda": 1.2249999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 43260898,
+          "average_aoi": 2.667273209724285,
+          "mean_paoi": 3.142770062614729
+        },
+        {
+          "replication": 1,
+          "seed": 43268817,
+          "average_aoi": 2.715629466338989,
+          "mean_paoi": 3.192968875181841
+        },
+        {
+          "replication": 2,
+          "seed": 43276736,
+          "average_aoi": 2.633094004573611,
+          "mean_paoi": 3.093831193115761
+        },
+        {
+          "replication": 3,
+          "seed": 43284655,
+          "average_aoi": 2.65908324286108,
+          "mean_paoi": 3.128436391315465
+        },
+        {
+          "replication": 4,
+          "seed": 43292574,
+          "average_aoi": 2.684983011773189,
+          "mean_paoi": 3.154492943511996
+        },
+        {
+          "replication": 5,
+          "seed": 43300493,
+          "average_aoi": 2.633461606084162,
+          "mean_paoi": 3.101709194592
+        },
+        {
+          "replication": 6,
+          "seed": 43308412,
+          "average_aoi": 2.66192683763223,
+          "mean_paoi": 3.141143231793797
+        },
+        {
+          "replication": 7,
+          "seed": 43316331,
+          "average_aoi": 2.659766120069385,
+          "mean_paoi": 3.119807911066957
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.664402187382116,
+        "half_width_95": 0.022453884581044938
+      },
+      "mean_paoi": {
+        "estimate": 3.1343949753990685,
+        "half_width_95": 0.026271700171881407
+      }
+    },
+    "c=2|beta=0.100|rho=0.900": {
+      "c": 2,
+      "beta": 0.1,
+      "rho": 0.9,
+      "lambda": 1.575,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 44260901,
+          "average_aoi": 6.815991188739301,
+          "mean_paoi": 7.382086038147622
+        },
+        {
+          "replication": 1,
+          "seed": 44268820,
+          "average_aoi": 6.683779102134957,
+          "mean_paoi": 7.238678890077082
+        },
+        {
+          "replication": 2,
+          "seed": 44276739,
+          "average_aoi": 6.706310623139549,
+          "mean_paoi": 7.281311115163785
+        },
+        {
+          "replication": 3,
+          "seed": 44284658,
+          "average_aoi": 7.207725834015645,
+          "mean_paoi": 7.785540319705125
+        },
+        {
+          "replication": 4,
+          "seed": 44292577,
+          "average_aoi": 6.280625893309823,
+          "mean_paoi": 6.840774392074064
+        },
+        {
+          "replication": 5,
+          "seed": 44300496,
+          "average_aoi": 6.601382280530206,
+          "mean_paoi": 7.158735872720057
+        },
+        {
+          "replication": 6,
+          "seed": 44308415,
+          "average_aoi": 6.722781313554868,
+          "mean_paoi": 7.313996524834308
+        },
+        {
+          "replication": 7,
+          "seed": 44316334,
+          "average_aoi": 6.830191767772801,
+          "mean_paoi": 7.393336018083698
+        }
+      ],
+      "average_aoi": {
+        "estimate": 6.731098500399644,
+        "half_width_95": 0.2159077280356351
+      },
+      "mean_paoi": {
+        "estimate": 7.299307396350718,
+        "half_width_95": 0.2203637293828395
+      }
+    },
+    "c=3|beta=0.100|rho=0.100": {
+      "c": 3,
+      "beta": 0.1,
+      "rho": 0.1,
+      "lambda": 0.26250000000000007,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 45260904,
+          "average_aoi": 4.705704434995662,
+          "mean_paoi": 5.097667244683768
+        },
+        {
+          "replication": 1,
+          "seed": 45268823,
+          "average_aoi": 4.702126628253807,
+          "mean_paoi": 5.114356718794353
+        },
+        {
+          "replication": 2,
+          "seed": 45276742,
+          "average_aoi": 4.727013382092372,
+          "mean_paoi": 5.122232496286268
+        },
+        {
+          "replication": 3,
+          "seed": 45284661,
+          "average_aoi": 4.757218877218296,
+          "mean_paoi": 5.131872709987499
+        },
+        {
+          "replication": 4,
+          "seed": 45292580,
+          "average_aoi": 4.683996564417253,
+          "mean_paoi": 5.132526965952278
+        },
+        {
+          "replication": 5,
+          "seed": 45300499,
+          "average_aoi": 4.711973451885328,
+          "mean_paoi": 5.130023110375537
+        },
+        {
+          "replication": 6,
+          "seed": 45308418,
+          "average_aoi": 4.70925387005005,
+          "mean_paoi": 5.1232850789076
+        },
+        {
+          "replication": 7,
+          "seed": 45316337,
+          "average_aoi": 4.709148653949573,
+          "mean_paoi": 5.11004670726241
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.713304482857792,
+        "half_width_95": 0.017856763912527867
+      },
+      "mean_paoi": {
+        "estimate": 5.120251379031214,
+        "half_width_95": 0.010206333606182576
+      }
+    },
+    "c=3|beta=0.100|rho=0.300": {
+      "c": 3,
+      "beta": 0.1,
+      "rho": 0.3,
+      "lambda": 0.7874999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 46260907,
+          "average_aoi": 2.074780423295149,
+          "mean_paoi": 2.399620565497325
+        },
+        {
+          "replication": 1,
+          "seed": 46268826,
+          "average_aoi": 2.079401289100252,
+          "mean_paoi": 2.402411600287667
+        },
+        {
+          "replication": 2,
+          "seed": 46276745,
+          "average_aoi": 2.092391000874326,
+          "mean_paoi": 2.416273158488828
+        },
+        {
+          "replication": 3,
+          "seed": 46284664,
+          "average_aoi": 2.082631887603565,
+          "mean_paoi": 2.405886599936749
+        },
+        {
+          "replication": 4,
+          "seed": 46292583,
+          "average_aoi": 2.093091118110031,
+          "mean_paoi": 2.415569808932704
+        },
+        {
+          "replication": 5,
+          "seed": 46300502,
+          "average_aoi": 2.079390001563941,
+          "mean_paoi": 2.397879967404346
+        },
+        {
+          "replication": 6,
+          "seed": 46308421,
+          "average_aoi": 2.08202031872484,
+          "mean_paoi": 2.406745538813816
+        },
+        {
+          "replication": 7,
+          "seed": 46316340,
+          "average_aoi": 2.079065798731091,
+          "mean_paoi": 2.403455512625665
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.0828464797503994,
+        "half_width_95": 0.0054725899809981
+      },
+      "mean_paoi": {
+        "estimate": 2.4059803439983876,
+        "half_width_95": 0.005684834844378804
+      }
+    },
+    "c=3|beta=0.100|rho=0.500": {
+      "c": 3,
+      "beta": 0.1,
+      "rho": 0.5,
+      "lambda": 1.3125,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 47260910,
+          "average_aoi": 1.630825339665188,
+          "mean_paoi": 1.943357994866215
+        },
+        {
+          "replication": 1,
+          "seed": 47268829,
+          "average_aoi": 1.64413115968874,
+          "mean_paoi": 1.953823376534049
+        },
+        {
+          "replication": 2,
+          "seed": 47276748,
+          "average_aoi": 1.639774712317193,
+          "mean_paoi": 1.952133184771915
+        },
+        {
+          "replication": 3,
+          "seed": 47284667,
+          "average_aoi": 1.631418852794199,
+          "mean_paoi": 1.944005996765055
+        },
+        {
+          "replication": 4,
+          "seed": 47292586,
+          "average_aoi": 1.63937343169181,
+          "mean_paoi": 1.949945650384822
+        },
+        {
+          "replication": 5,
+          "seed": 47300505,
+          "average_aoi": 1.635448726601431,
+          "mean_paoi": 1.952320238170089
+        },
+        {
+          "replication": 6,
+          "seed": 47308424,
+          "average_aoi": 1.630671131234957,
+          "mean_paoi": 1.93844569443675
+        },
+        {
+          "replication": 7,
+          "seed": 47316343,
+          "average_aoi": 1.652653234440405,
+          "mean_paoi": 1.966791791944843
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.6380370735542404,
+        "half_width_95": 0.006416480097399665
+      },
+      "mean_paoi": {
+        "estimate": 1.9501029909842174,
+        "half_width_95": 0.0072054614646750266
+      }
+    },
+    "c=3|beta=0.100|rho=0.700": {
+      "c": 3,
+      "beta": 0.1,
+      "rho": 0.7,
+      "lambda": 1.8374999999999997,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 48260913,
+          "average_aoi": 1.863069080598381,
+          "mean_paoi": 2.211881720593695
+        },
+        {
+          "replication": 1,
+          "seed": 48268832,
+          "average_aoi": 1.840854460967847,
+          "mean_paoi": 2.188124574413782
+        },
+        {
+          "replication": 2,
+          "seed": 48276751,
+          "average_aoi": 1.82859218250762,
+          "mean_paoi": 2.171624701985869
+        },
+        {
+          "replication": 3,
+          "seed": 48284670,
+          "average_aoi": 1.810990015539137,
+          "mean_paoi": 2.151600965197459
+        },
+        {
+          "replication": 4,
+          "seed": 48292589,
+          "average_aoi": 1.853835194361573,
+          "mean_paoi": 2.199719082763308
+        },
+        {
+          "replication": 5,
+          "seed": 48300508,
+          "average_aoi": 1.808282299386889,
+          "mean_paoi": 2.146696557458419
+        },
+        {
+          "replication": 6,
+          "seed": 48308427,
+          "average_aoi": 1.822808851471411,
+          "mean_paoi": 2.165447039744469
+        },
+        {
+          "replication": 7,
+          "seed": 48316346,
+          "average_aoi": 1.814296422609679,
+          "mean_paoi": 2.153266593311161
+        }
+      ],
+      "average_aoi": {
+        "estimate": 1.830341063430317,
+        "half_width_95": 0.01705126763252796
+      },
+      "mean_paoi": {
+        "estimate": 2.17354515443352,
+        "half_width_95": 0.020109756842209073
+      }
+    },
+    "c=3|beta=0.100|rho=0.900": {
+      "c": 3,
+      "beta": 0.1,
+      "rho": 0.9,
+      "lambda": 2.3625000000000003,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 49260916,
+          "average_aoi": 4.434352742293049,
+          "mean_paoi": 4.837589158631127
+        },
+        {
+          "replication": 1,
+          "seed": 49268835,
+          "average_aoi": 4.555963359445455,
+          "mean_paoi": 4.960795229844117
+        },
+        {
+          "replication": 2,
+          "seed": 49276754,
+          "average_aoi": 4.563598268574691,
+          "mean_paoi": 4.960895279450542
+        },
+        {
+          "replication": 3,
+          "seed": 49284673,
+          "average_aoi": 4.245212417841103,
+          "mean_paoi": 4.651273679926039
+        },
+        {
+          "replication": 4,
+          "seed": 49292592,
+          "average_aoi": 4.386690614380731,
+          "mean_paoi": 4.790986253183897
+        },
+        {
+          "replication": 5,
+          "seed": 49300511,
+          "average_aoi": 4.135360430150459,
+          "mean_paoi": 4.530067022379574
+        },
+        {
+          "replication": 6,
+          "seed": 49308430,
+          "average_aoi": 4.182112055882843,
+          "mean_paoi": 4.577397627940056
+        },
+        {
+          "replication": 7,
+          "seed": 49316349,
+          "average_aoi": 4.597351546664634,
+          "mean_paoi": 5.006130447381111
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.38758017940412,
+        "half_width_95": 0.1520771347437069
+      },
+      "mean_paoi": {
+        "estimate": 4.789391837342057,
+        "half_width_95": 0.15459485352583618
+      }
+    },
+    "c=1|beta=0.300|rho=0.100": {
+      "c": 1,
+      "beta": 0.3,
+      "rho": 0.1,
+      "lambda": 0.06999999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 50260919,
+          "average_aoi": 15.98147876656857,
+          "mean_paoi": 16.41895958444053
+        },
+        {
+          "replication": 1,
+          "seed": 50268838,
+          "average_aoi": 16.37946353044247,
+          "mean_paoi": 16.30308170770256
+        },
+        {
+          "replication": 2,
+          "seed": 50276757,
+          "average_aoi": 16.03461969438118,
+          "mean_paoi": 16.33244213827695
+        },
+        {
+          "replication": 3,
+          "seed": 50284676,
+          "average_aoi": 16.38145948949387,
+          "mean_paoi": 16.36874697283958
+        },
+        {
+          "replication": 4,
+          "seed": 50292595,
+          "average_aoi": 16.33772544418504,
+          "mean_paoi": 16.61065107733107
+        },
+        {
+          "replication": 5,
+          "seed": 50300514,
+          "average_aoi": 16.45063507997397,
+          "mean_paoi": 16.44391680702745
+        },
+        {
+          "replication": 6,
+          "seed": 50308433,
+          "average_aoi": 16.29449275773795,
+          "mean_paoi": 16.65605875902048
+        },
+        {
+          "replication": 7,
+          "seed": 50316352,
+          "average_aoi": 16.38194197833238,
+          "mean_paoi": 16.39328094430267
+        }
+      ],
+      "average_aoi": {
+        "estimate": 16.280227092639432,
+        "half_width_95": 0.1456843073195352
+      },
+      "mean_paoi": {
+        "estimate": 16.440892248867662,
+        "half_width_95": 0.10660956249004963
+      }
+    },
+    "c=1|beta=0.300|rho=0.300": {
+      "c": 1,
+      "beta": 0.3,
+      "rho": 0.3,
+      "lambda": 0.21,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 51260922,
+          "average_aoi": 6.850281772573255,
+          "mean_paoi": 7.360337300740433
+        },
+        {
+          "replication": 1,
+          "seed": 51268841,
+          "average_aoi": 6.917538431241179,
+          "mean_paoi": 7.439665393831163
+        },
+        {
+          "replication": 2,
+          "seed": 51276760,
+          "average_aoi": 6.868395617054597,
+          "mean_paoi": 7.391252590342782
+        },
+        {
+          "replication": 3,
+          "seed": 51284679,
+          "average_aoi": 6.9964130662859,
+          "mean_paoi": 7.44825274949852
+        },
+        {
+          "replication": 4,
+          "seed": 51292598,
+          "average_aoi": 6.957947875727671,
+          "mean_paoi": 7.465881545937874
+        },
+        {
+          "replication": 5,
+          "seed": 51300517,
+          "average_aoi": 6.841410170611687,
+          "mean_paoi": 7.361042617375911
+        },
+        {
+          "replication": 6,
+          "seed": 51308436,
+          "average_aoi": 6.962428102196244,
+          "mean_paoi": 7.442658228129036
+        },
+        {
+          "replication": 7,
+          "seed": 51316355,
+          "average_aoi": 6.891447804988468,
+          "mean_paoi": 7.378810025906987
+        }
+      ],
+      "average_aoi": {
+        "estimate": 6.910732855084875,
+        "half_width_95": 0.0478313719354955
+      },
+      "mean_paoi": {
+        "estimate": 7.410987556470339,
+        "half_width_95": 0.03562708009186579
+      }
+    },
+    "c=1|beta=0.300|rho=0.500": {
+      "c": 1,
+      "beta": 0.3,
+      "rho": 0.5,
+      "lambda": 0.35,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 52260925,
+          "average_aoi": 5.791167737030935,
+          "mean_paoi": 6.604447222953007
+        },
+        {
+          "replication": 1,
+          "seed": 52268844,
+          "average_aoi": 5.757931913677105,
+          "mean_paoi": 6.529158964365182
+        },
+        {
+          "replication": 2,
+          "seed": 52276763,
+          "average_aoi": 5.820944860665343,
+          "mean_paoi": 6.599858475302233
+        },
+        {
+          "replication": 3,
+          "seed": 52284682,
+          "average_aoi": 5.854184542902086,
+          "mean_paoi": 6.645930243345861
+        },
+        {
+          "replication": 4,
+          "seed": 52292601,
+          "average_aoi": 5.818188079687602,
+          "mean_paoi": 6.61828981306923
+        },
+        {
+          "replication": 5,
+          "seed": 52300520,
+          "average_aoi": 5.769304087022782,
+          "mean_paoi": 6.557098118944676
+        },
+        {
+          "replication": 6,
+          "seed": 52308439,
+          "average_aoi": 5.822550121179295,
+          "mean_paoi": 6.606473600088592
+        },
+        {
+          "replication": 7,
+          "seed": 52316358,
+          "average_aoi": 5.788834445034192,
+          "mean_paoi": 6.591843815762955
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.8028882233999175,
+        "half_width_95": 0.026553885179712577
+      },
+      "mean_paoi": {
+        "estimate": 6.5941375317289666,
+        "half_width_95": 0.030236443645594687
+      }
+    },
+    "c=1|beta=0.300|rho=0.700": {
+      "c": 1,
+      "beta": 0.3,
+      "rho": 0.7,
+      "lambda": 0.48999999999999994,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 53260928,
+          "average_aoi": 7.172510795884989,
+          "mean_paoi": 8.224464690040138
+        },
+        {
+          "replication": 1,
+          "seed": 53268847,
+          "average_aoi": 7.258619084748986,
+          "mean_paoi": 8.319927439947646
+        },
+        {
+          "replication": 2,
+          "seed": 53276766,
+          "average_aoi": 7.075393822737085,
+          "mean_paoi": 8.103369947984579
+        },
+        {
+          "replication": 3,
+          "seed": 53284685,
+          "average_aoi": 7.112617534369255,
+          "mean_paoi": 8.18260103121467
+        },
+        {
+          "replication": 4,
+          "seed": 53292604,
+          "average_aoi": 7.179787708902255,
+          "mean_paoi": 8.216665924862253
+        },
+        {
+          "replication": 5,
+          "seed": 53300523,
+          "average_aoi": 7.269272502033877,
+          "mean_paoi": 8.314266701346732
+        },
+        {
+          "replication": 6,
+          "seed": 53308442,
+          "average_aoi": 7.072000763226503,
+          "mean_paoi": 8.103692234906545
+        },
+        {
+          "replication": 7,
+          "seed": 53316361,
+          "average_aoi": 7.153012614622893,
+          "mean_paoi": 8.199814924097481
+        }
+      ],
+      "average_aoi": {
+        "estimate": 7.16165185331573,
+        "half_width_95": 0.06271226972851905
+      },
+      "mean_paoi": {
+        "estimate": 8.208100361800007,
+        "half_width_95": 0.068289677020748
+      }
+    },
+    "c=1|beta=0.300|rho=0.900": {
+      "c": 1,
+      "beta": 0.3,
+      "rho": 0.9,
+      "lambda": 0.63,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 54260931,
+          "average_aoi": 17.18641890254821,
+          "mean_paoi": 18.48610532424922
+        },
+        {
+          "replication": 1,
+          "seed": 54268850,
+          "average_aoi": 17.88757993482951,
+          "mean_paoi": 19.12024374954678
+        },
+        {
+          "replication": 2,
+          "seed": 54276769,
+          "average_aoi": 20.05338650863702,
+          "mean_paoi": 21.32519966093171
+        },
+        {
+          "replication": 3,
+          "seed": 54284688,
+          "average_aoi": 19.89415313492231,
+          "mean_paoi": 21.2073718289086
+        },
+        {
+          "replication": 4,
+          "seed": 54292607,
+          "average_aoi": 17.84466398851566,
+          "mean_paoi": 19.14940533633062
+        },
+        {
+          "replication": 5,
+          "seed": 54300526,
+          "average_aoi": 18.14198573735716,
+          "mean_paoi": 19.39117275773837
+        },
+        {
+          "replication": 6,
+          "seed": 54308445,
+          "average_aoi": 17.01163144057912,
+          "mean_paoi": 18.32326033567825
+        },
+        {
+          "replication": 7,
+          "seed": 54316364,
+          "average_aoi": 17.98852726609733,
+          "mean_paoi": 19.22876542046338
+        }
+      ],
+      "average_aoi": {
+        "estimate": 18.25104336418579,
+        "half_width_95": 0.9477413989274529
+      },
+      "mean_paoi": {
+        "estimate": 19.528940551730866,
+        "half_width_95": 0.948222620675298
+      }
+    },
+    "c=2|beta=0.300|rho=0.100": {
+      "c": 2,
+      "beta": 0.3,
+      "rho": 0.1,
+      "lambda": 0.13999999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 55260934,
+          "average_aoi": 8.183357159112658,
+          "mean_paoi": 8.553870295086726
+        },
+        {
+          "replication": 1,
+          "seed": 55268853,
+          "average_aoi": 8.357010587553344,
+          "mean_paoi": 8.708363282241848
+        },
+        {
+          "replication": 2,
+          "seed": 55276772,
+          "average_aoi": 8.366899637075214,
+          "mean_paoi": 8.746134454927178
+        },
+        {
+          "replication": 3,
+          "seed": 55284691,
+          "average_aoi": 8.310031808125078,
+          "mean_paoi": 8.669210471684636
+        },
+        {
+          "replication": 4,
+          "seed": 55292610,
+          "average_aoi": 8.288120461862682,
+          "mean_paoi": 8.71292458080008
+        },
+        {
+          "replication": 5,
+          "seed": 55300529,
+          "average_aoi": 8.400785645387737,
+          "mean_paoi": 8.713099786093503
+        },
+        {
+          "replication": 6,
+          "seed": 55308448,
+          "average_aoi": 8.212354668530237,
+          "mean_paoi": 8.62695817613225
+        },
+        {
+          "replication": 7,
+          "seed": 55316367,
+          "average_aoi": 8.198773292712817,
+          "mean_paoi": 8.650935414878873
+        }
+      ],
+      "average_aoi": {
+        "estimate": 8.28966665754497,
+        "half_width_95": 0.06980732103994393
+      },
+      "mean_paoi": {
+        "estimate": 8.672687057730638,
+        "half_width_95": 0.05154870635721124
+      }
+    },
+    "c=2|beta=0.300|rho=0.300": {
+      "c": 2,
+      "beta": 0.3,
+      "rho": 0.3,
+      "lambda": 0.42,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 56260937,
+          "average_aoi": 3.582861098197252,
+          "mean_paoi": 4.014834959431269
+        },
+        {
+          "replication": 1,
+          "seed": 56268856,
+          "average_aoi": 3.57485806728823,
+          "mean_paoi": 3.991084389129117
+        },
+        {
+          "replication": 2,
+          "seed": 56276775,
+          "average_aoi": 3.586766253193967,
+          "mean_paoi": 3.993502792827182
+        },
+        {
+          "replication": 3,
+          "seed": 56284694,
+          "average_aoi": 3.587946259404447,
+          "mean_paoi": 3.993846477105126
+        },
+        {
+          "replication": 4,
+          "seed": 56292613,
+          "average_aoi": 3.59755513920903,
+          "mean_paoi": 4.019431725561073
+        },
+        {
+          "replication": 5,
+          "seed": 56300532,
+          "average_aoi": 3.586578934295283,
+          "mean_paoi": 3.994909250818439
+        },
+        {
+          "replication": 6,
+          "seed": 56308451,
+          "average_aoi": 3.593318247087925,
+          "mean_paoi": 4.013532762947981
+        },
+        {
+          "replication": 7,
+          "seed": 56316370,
+          "average_aoi": 3.585285226235051,
+          "mean_paoi": 3.999408637538874
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.5868961531138983,
+        "half_width_95": 0.005651382743967763
+      },
+      "mean_paoi": {
+        "estimate": 4.002568874419882,
+        "half_width_95": 0.009552215612304384
+      }
+    },
+    "c=2|beta=0.300|rho=0.500": {
+      "c": 2,
+      "beta": 0.3,
+      "rho": 0.5,
+      "lambda": 0.7,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 57260940,
+          "average_aoi": 2.949900525511987,
+          "mean_paoi": 3.41899071186416
+        },
+        {
+          "replication": 1,
+          "seed": 57268859,
+          "average_aoi": 2.954185307185963,
+          "mean_paoi": 3.439406384406505
+        },
+        {
+          "replication": 2,
+          "seed": 57276778,
+          "average_aoi": 2.961066371076922,
+          "mean_paoi": 3.442465551833357
+        },
+        {
+          "replication": 3,
+          "seed": 57284697,
+          "average_aoi": 2.949939193981039,
+          "mean_paoi": 3.428206048055392
+        },
+        {
+          "replication": 4,
+          "seed": 57292616,
+          "average_aoi": 2.958118681925554,
+          "mean_paoi": 3.440929890981415
+        },
+        {
+          "replication": 5,
+          "seed": 57300535,
+          "average_aoi": 2.990826071496695,
+          "mean_paoi": 3.473339947629476
+        },
+        {
+          "replication": 6,
+          "seed": 57308454,
+          "average_aoi": 2.967637146123544,
+          "mean_paoi": 3.445708117896661
+        },
+        {
+          "replication": 7,
+          "seed": 57316373,
+          "average_aoi": 2.950683073160421,
+          "mean_paoi": 3.429059581527901
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.9602945463077655,
+        "half_width_95": 0.011551403448965327
+      },
+      "mean_paoi": {
+        "estimate": 3.4397632792743584,
+        "half_width_95": 0.01359535087638761
+      }
+    },
+    "c=2|beta=0.300|rho=0.700": {
+      "c": 2,
+      "beta": 0.3,
+      "rho": 0.7,
+      "lambda": 0.9799999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 58260943,
+          "average_aoi": 3.606021163002577,
+          "mean_paoi": 4.180692609271153
+        },
+        {
+          "replication": 1,
+          "seed": 58268862,
+          "average_aoi": 3.541085827262261,
+          "mean_paoi": 4.106345635933742
+        },
+        {
+          "replication": 2,
+          "seed": 58276781,
+          "average_aoi": 3.591095377036845,
+          "mean_paoi": 4.163188312079815
+        },
+        {
+          "replication": 3,
+          "seed": 58284700,
+          "average_aoi": 3.62073979703857,
+          "mean_paoi": 4.201333075323691
+        },
+        {
+          "replication": 4,
+          "seed": 58292619,
+          "average_aoi": 3.622311413534674,
+          "mean_paoi": 4.197068411567288
+        },
+        {
+          "replication": 5,
+          "seed": 58300538,
+          "average_aoi": 3.601920007722238,
+          "mean_paoi": 4.180169335173616
+        },
+        {
+          "replication": 6,
+          "seed": 58308457,
+          "average_aoi": 3.661804556282878,
+          "mean_paoi": 4.23355638819061
+        },
+        {
+          "replication": 7,
+          "seed": 58316376,
+          "average_aoi": 3.555800429006365,
+          "mean_paoi": 4.126011843620373
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.600097321360801,
+        "half_width_95": 0.032055676639150314
+      },
+      "mean_paoi": {
+        "estimate": 4.173545701395036,
+        "half_width_95": 0.03447622584026104
+      }
+    },
+    "c=2|beta=0.300|rho=0.900": {
+      "c": 2,
+      "beta": 0.3,
+      "rho": 0.9,
+      "lambda": 1.26,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 59260946,
+          "average_aoi": 9.049347442658526,
+          "mean_paoi": 9.710240473444589
+        },
+        {
+          "replication": 1,
+          "seed": 59268865,
+          "average_aoi": 10.32167731063192,
+          "mean_paoi": 11.03913968219299
+        },
+        {
+          "replication": 2,
+          "seed": 59276784,
+          "average_aoi": 9.725317220758539,
+          "mean_paoi": 10.41137401864051
+        },
+        {
+          "replication": 3,
+          "seed": 59284703,
+          "average_aoi": 9.869186807509786,
+          "mean_paoi": 10.52202576740462
+        },
+        {
+          "replication": 4,
+          "seed": 59292622,
+          "average_aoi": 9.184183264478726,
+          "mean_paoi": 9.865721338025656
+        },
+        {
+          "replication": 5,
+          "seed": 59300541,
+          "average_aoi": 10.05129248990207,
+          "mean_paoi": 10.73820983470805
+        },
+        {
+          "replication": 6,
+          "seed": 59308460,
+          "average_aoi": 9.924192726554251,
+          "mean_paoi": 10.63327826081209
+        },
+        {
+          "replication": 7,
+          "seed": 59316379,
+          "average_aoi": 9.290433961142659,
+          "mean_paoi": 9.943169881667394
+        }
+      ],
+      "average_aoi": {
+        "estimate": 9.67695390295456,
+        "half_width_95": 0.37948978168116587
+      },
+      "mean_paoi": {
+        "estimate": 10.357894907111987,
+        "half_width_95": 0.3931529757250821
+      }
+    },
+    "c=3|beta=0.300|rho=0.100": {
+      "c": 3,
+      "beta": 0.3,
+      "rho": 0.1,
+      "lambda": 0.21000000000000002,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 60260949,
+          "average_aoi": 5.784407376690455,
+          "mean_paoi": 6.155837765785891
+        },
+        {
+          "replication": 1,
+          "seed": 60268868,
+          "average_aoi": 5.856637542695763,
+          "mean_paoi": 6.166237524071714
+        },
+        {
+          "replication": 2,
+          "seed": 60276787,
+          "average_aoi": 5.740697965254545,
+          "mean_paoi": 6.149353945221443
+        },
+        {
+          "replication": 3,
+          "seed": 60284706,
+          "average_aoi": 5.732081398757289,
+          "mean_paoi": 6.130462669077045
+        },
+        {
+          "replication": 4,
+          "seed": 60292625,
+          "average_aoi": 5.785474423124747,
+          "mean_paoi": 6.162499370532176
+        },
+        {
+          "replication": 5,
+          "seed": 60300544,
+          "average_aoi": 5.669481026409165,
+          "mean_paoi": 6.120083550628676
+        },
+        {
+          "replication": 6,
+          "seed": 60308463,
+          "average_aoi": 5.676348094640677,
+          "mean_paoi": 6.098922998864491
+        },
+        {
+          "replication": 7,
+          "seed": 60316382,
+          "average_aoi": 5.740882827027273,
+          "mean_paoi": 6.142487581785535
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.7482513318249895,
+        "half_width_95": 0.051135160815743055
+      },
+      "mean_paoi": {
+        "estimate": 6.140735675745871,
+        "half_width_95": 0.019246035937135423
+      }
+    },
+    "c=3|beta=0.300|rho=0.300": {
+      "c": 3,
+      "beta": 0.3,
+      "rho": 0.3,
+      "lambda": 0.6299999999999999,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 61260952,
+          "average_aoi": 2.529229328276359,
+          "mean_paoi": 2.887945960000842
+        },
+        {
+          "replication": 1,
+          "seed": 61268871,
+          "average_aoi": 2.529848456334734,
+          "mean_paoi": 2.890854456128087
+        },
+        {
+          "replication": 2,
+          "seed": 61276790,
+          "average_aoi": 2.528187840195635,
+          "mean_paoi": 2.886116653657222
+        },
+        {
+          "replication": 3,
+          "seed": 61284709,
+          "average_aoi": 2.538593305956928,
+          "mean_paoi": 2.896228687286723
+        },
+        {
+          "replication": 4,
+          "seed": 61292628,
+          "average_aoi": 2.515445747956384,
+          "mean_paoi": 2.875492107314425
+        },
+        {
+          "replication": 5,
+          "seed": 61300547,
+          "average_aoi": 2.529406637864262,
+          "mean_paoi": 2.891979038480245
+        },
+        {
+          "replication": 6,
+          "seed": 61308466,
+          "average_aoi": 2.517689801819041,
+          "mean_paoi": 2.884884985829959
+        },
+        {
+          "replication": 7,
+          "seed": 61316385,
+          "average_aoi": 2.547200949966578,
+          "mean_paoi": 2.902117210566812
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.52945025854624,
+        "half_width_95": 0.008566198972236774
+      },
+      "mean_paoi": {
+        "estimate": 2.8894523874080393,
+        "half_width_95": 0.006656838524342195
+      }
+    },
+    "c=3|beta=0.300|rho=0.500": {
+      "c": 3,
+      "beta": 0.3,
+      "rho": 0.5,
+      "lambda": 1.0499999999999998,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 62260955,
+          "average_aoi": 2.043103363434957,
+          "mean_paoi": 2.413353360623337
+        },
+        {
+          "replication": 1,
+          "seed": 62268874,
+          "average_aoi": 2.056699383634401,
+          "mean_paoi": 2.430020635278163
+        },
+        {
+          "replication": 2,
+          "seed": 62276793,
+          "average_aoi": 2.059792317926331,
+          "mean_paoi": 2.433715165298781
+        },
+        {
+          "replication": 3,
+          "seed": 62284712,
+          "average_aoi": 2.061158140323244,
+          "mean_paoi": 2.429321822348893
+        },
+        {
+          "replication": 4,
+          "seed": 62292631,
+          "average_aoi": 2.067144936792021,
+          "mean_paoi": 2.437776314728074
+        },
+        {
+          "replication": 5,
+          "seed": 62300550,
+          "average_aoi": 2.066786543849945,
+          "mean_paoi": 2.435258821564092
+        },
+        {
+          "replication": 6,
+          "seed": 62308469,
+          "average_aoi": 2.048626959615385,
+          "mean_paoi": 2.420254248574522
+        },
+        {
+          "replication": 7,
+          "seed": 62316388,
+          "average_aoi": 2.043383039516276,
+          "mean_paoi": 2.415194647469472
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.05583683563657,
+        "half_width_95": 0.008128256374269208
+      },
+      "mean_paoi": {
+        "estimate": 2.426861876985667,
+        "half_width_95": 0.007835535962277011
+      }
+    },
+    "c=3|beta=0.300|rho=0.700": {
+      "c": 3,
+      "beta": 0.3,
+      "rho": 0.7,
+      "lambda": 1.4699999999999998,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 63260958,
+          "average_aoi": 2.446232908824461,
+          "mean_paoi": 2.862130355508115
+        },
+        {
+          "replication": 1,
+          "seed": 63268877,
+          "average_aoi": 2.393971170570242,
+          "mean_paoi": 2.803705921596754
+        },
+        {
+          "replication": 2,
+          "seed": 63276796,
+          "average_aoi": 2.433679775299045,
+          "mean_paoi": 2.846644676706707
+        },
+        {
+          "replication": 3,
+          "seed": 63284715,
+          "average_aoi": 2.442691317372168,
+          "mean_paoi": 2.85992731248376
+        },
+        {
+          "replication": 4,
+          "seed": 63292634,
+          "average_aoi": 2.447925266876571,
+          "mean_paoi": 2.859605762905078
+        },
+        {
+          "replication": 5,
+          "seed": 63300553,
+          "average_aoi": 2.454377661194379,
+          "mean_paoi": 2.870726586343348
+        },
+        {
+          "replication": 6,
+          "seed": 63308472,
+          "average_aoi": 2.407671755974523,
+          "mean_paoi": 2.823240282190065
+        },
+        {
+          "replication": 7,
+          "seed": 63316391,
+          "average_aoi": 2.449022168035214,
+          "mean_paoi": 2.860904074282547
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.4344465030183255,
+        "half_width_95": 0.01829994490650722
+      },
+      "mean_paoi": {
+        "estimate": 2.8483606215020467,
+        "half_width_95": 0.019312522359273023
+      }
+    },
+    "c=3|beta=0.300|rho=0.900": {
+      "c": 3,
+      "beta": 0.3,
+      "rho": 0.9,
+      "lambda": 1.89,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 64260961,
+          "average_aoi": 5.941598983036436,
+          "mean_paoi": 6.421309291084447
+        },
+        {
+          "replication": 1,
+          "seed": 64268880,
+          "average_aoi": 6.273894499261345,
+          "mean_paoi": 6.759882686517054
+        },
+        {
+          "replication": 2,
+          "seed": 64276799,
+          "average_aoi": 6.047703947225513,
+          "mean_paoi": 6.523314868854247
+        },
+        {
+          "replication": 3,
+          "seed": 64284718,
+          "average_aoi": 5.94608402498717,
+          "mean_paoi": 6.41970326283988
+        },
+        {
+          "replication": 4,
+          "seed": 64292637,
+          "average_aoi": 6.333647219994423,
+          "mean_paoi": 6.815133919241874
+        },
+        {
+          "replication": 5,
+          "seed": 64300556,
+          "average_aoi": 6.422214552610909,
+          "mean_paoi": 6.907405532479033
+        },
+        {
+          "replication": 6,
+          "seed": 64308475,
+          "average_aoi": 6.221830972641255,
+          "mean_paoi": 6.702310748627175
+        },
+        {
+          "replication": 7,
+          "seed": 64316394,
+          "average_aoi": 6.456595210632641,
+          "mean_paoi": 6.949466142026714
+        }
+      ],
+      "average_aoi": {
+        "estimate": 6.205446176298711,
+        "half_width_95": 0.1711059289864814
+      },
+      "mean_paoi": {
+        "estimate": 6.687315806458804,
+        "half_width_95": 0.175440027928657
+      }
+    },
+    "c=1|beta=0.700|rho=0.100": {
+      "c": 1,
+      "beta": 0.7,
+      "rho": 0.1,
+      "lambda": 0.05,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 65260964,
+          "average_aoi": 22.53624481360154,
+          "mean_paoi": 22.73619493741468
+        },
+        {
+          "replication": 1,
+          "seed": 65268883,
+          "average_aoi": 23.03767537222869,
+          "mean_paoi": 22.98335294056666
+        },
+        {
+          "replication": 2,
+          "seed": 65276802,
+          "average_aoi": 22.49514517680137,
+          "mean_paoi": 23.2012081114387
+        },
+        {
+          "replication": 3,
+          "seed": 65284721,
+          "average_aoi": 22.42885471527705,
+          "mean_paoi": 22.64419500281306
+        },
+        {
+          "replication": 4,
+          "seed": 65292640,
+          "average_aoi": 22.90316823019027,
+          "mean_paoi": 23.18008921674166
+        },
+        {
+          "replication": 5,
+          "seed": 65300559,
+          "average_aoi": 22.79874563324502,
+          "mean_paoi": 23.16538569741391
+        },
+        {
+          "replication": 6,
+          "seed": 65308478,
+          "average_aoi": 22.84327020454164,
+          "mean_paoi": 23.17493914033859
+        },
+        {
+          "replication": 7,
+          "seed": 65316397,
+          "average_aoi": 23.03132566670717,
+          "mean_paoi": 23.13744058972686
+        }
+      ],
+      "average_aoi": {
+        "estimate": 22.759303726574093,
+        "half_width_95": 0.20221174460672786
+      },
+      "mean_paoi": {
+        "estimate": 23.027850704556766,
+        "half_width_95": 0.18425681518644288
+      }
+    },
+    "c=1|beta=0.700|rho=0.300": {
+      "c": 1,
+      "beta": 0.7,
+      "rho": 0.3,
+      "lambda": 0.15,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 66260967,
+          "average_aoi": 9.853599699787846,
+          "mean_paoi": 10.60848557944962
+        },
+        {
+          "replication": 1,
+          "seed": 66268886,
+          "average_aoi": 9.812393384813674,
+          "mean_paoi": 10.5314527347472
+        },
+        {
+          "replication": 2,
+          "seed": 66276805,
+          "average_aoi": 9.85041074339691,
+          "mean_paoi": 10.56900830906845
+        },
+        {
+          "replication": 3,
+          "seed": 66284724,
+          "average_aoi": 9.7002186572812,
+          "mean_paoi": 10.48336617187376
+        },
+        {
+          "replication": 4,
+          "seed": 66292643,
+          "average_aoi": 9.689217896343594,
+          "mean_paoi": 10.48910869876324
+        },
+        {
+          "replication": 5,
+          "seed": 66300562,
+          "average_aoi": 9.687569237811891,
+          "mean_paoi": 10.5093698213772
+        },
+        {
+          "replication": 6,
+          "seed": 66308481,
+          "average_aoi": 9.896140383374316,
+          "mean_paoi": 10.55849444800158
+        },
+        {
+          "replication": 7,
+          "seed": 66316400,
+          "average_aoi": 9.836302900468441,
+          "mean_paoi": 10.54882239333686
+        }
+      ],
+      "average_aoi": {
+        "estimate": 9.790731612909735,
+        "half_width_95": 0.07087612456992445
+      },
+      "mean_paoi": {
+        "estimate": 10.537263519577238,
+        "half_width_95": 0.035610268619544534
+      }
+    },
+    "c=1|beta=0.700|rho=0.500": {
+      "c": 1,
+      "beta": 0.7,
+      "rho": 0.5,
+      "lambda": 0.25,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 67260970,
+          "average_aoi": 8.318184113876937,
+          "mean_paoi": 9.416847009819225
+        },
+        {
+          "replication": 1,
+          "seed": 67268889,
+          "average_aoi": 8.35081074649867,
+          "mean_paoi": 9.500676490140094
+        },
+        {
+          "replication": 2,
+          "seed": 67276808,
+          "average_aoi": 8.299688122747277,
+          "mean_paoi": 9.406273127949877
+        },
+        {
+          "replication": 3,
+          "seed": 67284727,
+          "average_aoi": 8.272470727119531,
+          "mean_paoi": 9.375760968004386
+        },
+        {
+          "replication": 4,
+          "seed": 67292646,
+          "average_aoi": 8.385280561683834,
+          "mean_paoi": 9.518772335871697
+        },
+        {
+          "replication": 5,
+          "seed": 67300565,
+          "average_aoi": 8.382387625982085,
+          "mean_paoi": 9.523332858772376
+        },
+        {
+          "replication": 6,
+          "seed": 67308484,
+          "average_aoi": 8.402098059404144,
+          "mean_paoi": 9.524235027496925
+        },
+        {
+          "replication": 7,
+          "seed": 67316403,
+          "average_aoi": 8.188151948082036,
+          "mean_paoi": 9.304178530476456
+        }
+      ],
+      "average_aoi": {
+        "estimate": 8.324883988174314,
+        "half_width_95": 0.05971315412033047
+      },
+      "mean_paoi": {
+        "estimate": 9.44625954356638,
+        "half_width_95": 0.06912869412259437
+      }
+    },
+    "c=1|beta=0.700|rho=0.700": {
+      "c": 1,
+      "beta": 0.7,
+      "rho": 0.7,
+      "lambda": 0.35,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 68260973,
+          "average_aoi": 10.54397843915146,
+          "mean_paoi": 12.05700225059596
+        },
+        {
+          "replication": 1,
+          "seed": 68268892,
+          "average_aoi": 10.34430469673632,
+          "mean_paoi": 11.77903116545707
+        },
+        {
+          "replication": 2,
+          "seed": 68276811,
+          "average_aoi": 10.25018249285693,
+          "mean_paoi": 11.75333187579083
+        },
+        {
+          "replication": 3,
+          "seed": 68284730,
+          "average_aoi": 10.30149786579924,
+          "mean_paoi": 11.80444106457304
+        },
+        {
+          "replication": 4,
+          "seed": 68292649,
+          "average_aoi": 10.44508255617198,
+          "mean_paoi": 11.93719320265321
+        },
+        {
+          "replication": 5,
+          "seed": 68300568,
+          "average_aoi": 10.49339273154447,
+          "mean_paoi": 12.06422434825087
+        },
+        {
+          "replication": 6,
+          "seed": 68308487,
+          "average_aoi": 10.50559664505332,
+          "mean_paoi": 12.08043874174271
+        },
+        {
+          "replication": 7,
+          "seed": 68316406,
+          "average_aoi": 10.34338543943101,
+          "mean_paoi": 11.81562258097078
+        }
+      ],
+      "average_aoi": {
+        "estimate": 10.40342760834309,
+        "half_width_95": 0.08992915532600812
+      },
+      "mean_paoi": {
+        "estimate": 11.91141065375431,
+        "half_width_95": 0.11692140810473062
+      }
+    },
+    "c=1|beta=0.700|rho=0.900": {
+      "c": 1,
+      "beta": 0.7,
+      "rho": 0.9,
+      "lambda": 0.45,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 69260976,
+          "average_aoi": 27.27391113343651,
+          "mean_paoi": 29.12778163171847
+        },
+        {
+          "replication": 1,
+          "seed": 69268895,
+          "average_aoi": 28.76912010503974,
+          "mean_paoi": 30.68268032299861
+        },
+        {
+          "replication": 2,
+          "seed": 69276814,
+          "average_aoi": 27.45014480148599,
+          "mean_paoi": 29.29787720474334
+        },
+        {
+          "replication": 3,
+          "seed": 69284733,
+          "average_aoi": 26.74528674595835,
+          "mean_paoi": 28.69251090184889
+        },
+        {
+          "replication": 4,
+          "seed": 69292652,
+          "average_aoi": 31.97583197958104,
+          "mean_paoi": 34.1527445523623
+        },
+        {
+          "replication": 5,
+          "seed": 69300571,
+          "average_aoi": 29.2422506981503,
+          "mean_paoi": 31.21457925615704
+        },
+        {
+          "replication": 6,
+          "seed": 69308490,
+          "average_aoi": 24.4065451268647,
+          "mean_paoi": 26.16691423469661
+        },
+        {
+          "replication": 7,
+          "seed": 69316409,
+          "average_aoi": 26.39551905508885,
+          "mean_paoi": 28.17467271597341
+        }
+      ],
+      "average_aoi": {
+        "estimate": 27.782326205700684,
+        "half_width_95": 1.881486147753743
+      },
+      "mean_paoi": {
+        "estimate": 29.688720102562336,
+        "half_width_95": 1.9834023132465612
+      }
+    },
+    "c=2|beta=0.700|rho=0.100": {
+      "c": 2,
+      "beta": 0.7,
+      "rho": 0.1,
+      "lambda": 0.1,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 70260979,
+          "average_aoi": 11.64382660928542,
+          "mean_paoi": 11.88207234563154
+        },
+        {
+          "replication": 1,
+          "seed": 70268898,
+          "average_aoi": 11.60176418457103,
+          "mean_paoi": 11.99463593153872
+        },
+        {
+          "replication": 2,
+          "seed": 70276817,
+          "average_aoi": 11.57845380382093,
+          "mean_paoi": 11.95117027608223
+        },
+        {
+          "replication": 3,
+          "seed": 70284736,
+          "average_aoi": 11.50001986023938,
+          "mean_paoi": 12.04465721094009
+        },
+        {
+          "replication": 4,
+          "seed": 70292655,
+          "average_aoi": 11.65094874249908,
+          "mean_paoi": 12.11313786281126
+        },
+        {
+          "replication": 5,
+          "seed": 70300574,
+          "average_aoi": 11.6521206532858,
+          "mean_paoi": 11.99663020577893
+        },
+        {
+          "replication": 6,
+          "seed": 70308493,
+          "average_aoi": 11.51783127876636,
+          "mean_paoi": 11.87465117731365
+        },
+        {
+          "replication": 7,
+          "seed": 70316412,
+          "average_aoi": 11.55331270820056,
+          "mean_paoi": 11.97591329630801
+        }
+      ],
+      "average_aoi": {
+        "estimate": 11.58728473008357,
+        "half_width_95": 0.05029490534646356
+      },
+      "mean_paoi": {
+        "estimate": 11.979108538300554,
+        "half_width_95": 0.06622660535392375
+      }
+    },
+    "c=2|beta=0.700|rho=0.300": {
+      "c": 2,
+      "beta": 0.7,
+      "rho": 0.3,
+      "lambda": 0.3,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 71260982,
+          "average_aoi": 4.952910861371744,
+          "mean_paoi": 5.489230800171311
+        },
+        {
+          "replication": 1,
+          "seed": 71268901,
+          "average_aoi": 4.949539852101505,
+          "mean_paoi": 5.48435560246182
+        },
+        {
+          "replication": 2,
+          "seed": 71276820,
+          "average_aoi": 4.992581529240383,
+          "mean_paoi": 5.503130236497204
+        },
+        {
+          "replication": 3,
+          "seed": 71284739,
+          "average_aoi": 4.995180183480129,
+          "mean_paoi": 5.523810175258354
+        },
+        {
+          "replication": 4,
+          "seed": 71292658,
+          "average_aoi": 4.998475626407254,
+          "mean_paoi": 5.539412945460342
+        },
+        {
+          "replication": 5,
+          "seed": 71300577,
+          "average_aoi": 5.000377302633281,
+          "mean_paoi": 5.512043013620363
+        },
+        {
+          "replication": 6,
+          "seed": 71308496,
+          "average_aoi": 5.013415711969159,
+          "mean_paoi": 5.520478298119242
+        },
+        {
+          "replication": 7,
+          "seed": 71316415,
+          "average_aoi": 4.932222770112355,
+          "mean_paoi": 5.472833639583699
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.979337979664477,
+        "half_width_95": 0.024886246896547344
+      },
+      "mean_paoi": {
+        "estimate": 5.5056618388965415,
+        "half_width_95": 0.018791964569984335
+      }
+    },
+    "c=2|beta=0.700|rho=0.500": {
+      "c": 2,
+      "beta": 0.7,
+      "rho": 0.5,
+      "lambda": 0.5,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 72260985,
+          "average_aoi": 4.172587628900458,
+          "mean_paoi": 4.806935027314491
+        },
+        {
+          "replication": 1,
+          "seed": 72268904,
+          "average_aoi": 4.133783922344628,
+          "mean_paoi": 4.767068725425894
+        },
+        {
+          "replication": 2,
+          "seed": 72276823,
+          "average_aoi": 4.210230260573931,
+          "mean_paoi": 4.832747799788357
+        },
+        {
+          "replication": 3,
+          "seed": 72284742,
+          "average_aoi": 4.171132232007073,
+          "mean_paoi": 4.799471546874416
+        },
+        {
+          "replication": 4,
+          "seed": 72292661,
+          "average_aoi": 4.150965883659157,
+          "mean_paoi": 4.787724416188942
+        },
+        {
+          "replication": 5,
+          "seed": 72300580,
+          "average_aoi": 4.18692869913617,
+          "mean_paoi": 4.804072872007199
+        },
+        {
+          "replication": 6,
+          "seed": 72308499,
+          "average_aoi": 4.107982371862438,
+          "mean_paoi": 4.728306928795643
+        },
+        {
+          "replication": 7,
+          "seed": 72316418,
+          "average_aoi": 4.148683099730472,
+          "mean_paoi": 4.794224310064242
+        }
+      ],
+      "average_aoi": {
+        "estimate": 4.160286762276791,
+        "half_width_95": 0.02668681692094975
+      },
+      "mean_paoi": {
+        "estimate": 4.790068953307397,
+        "half_width_95": 0.02597396798942423
+      }
+    },
+    "c=2|beta=0.700|rho=0.700": {
+      "c": 2,
+      "beta": 0.7,
+      "rho": 0.7,
+      "lambda": 0.7,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 73260988,
+          "average_aoi": 5.195999327064008,
+          "mean_paoi": 5.960667102074727
+        },
+        {
+          "replication": 1,
+          "seed": 73268907,
+          "average_aoi": 5.186852515892114,
+          "mean_paoi": 5.970859594302707
+        },
+        {
+          "replication": 2,
+          "seed": 73276826,
+          "average_aoi": 5.145228710094765,
+          "mean_paoi": 5.906641756072081
+        },
+        {
+          "replication": 3,
+          "seed": 73284745,
+          "average_aoi": 5.285358170350407,
+          "mean_paoi": 6.078809681806828
+        },
+        {
+          "replication": 4,
+          "seed": 73292664,
+          "average_aoi": 5.055859082067887,
+          "mean_paoi": 5.785078468660072
+        },
+        {
+          "replication": 5,
+          "seed": 73300583,
+          "average_aoi": 5.304394613842936,
+          "mean_paoi": 6.072073279625982
+        },
+        {
+          "replication": 6,
+          "seed": 73308502,
+          "average_aoi": 5.08750791413634,
+          "mean_paoi": 5.85046641025019
+        },
+        {
+          "replication": 7,
+          "seed": 73316421,
+          "average_aoi": 5.134231059717765,
+          "mean_paoi": 5.880598551330204
+        }
+      ],
+      "average_aoi": {
+        "estimate": 5.1744289241457775,
+        "half_width_95": 0.07335958289427665
+      },
+      "mean_paoi": {
+        "estimate": 5.938149355515349,
+        "half_width_95": 0.08637572566685468
+      }
+    },
+    "c=2|beta=0.700|rho=0.900": {
+      "c": 2,
+      "beta": 0.7,
+      "rho": 0.9,
+      "lambda": 0.9,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 74260991,
+          "average_aoi": 13.33878060417793,
+          "mean_paoi": 14.24162345289853
+        },
+        {
+          "replication": 1,
+          "seed": 74268910,
+          "average_aoi": 14.34663949340361,
+          "mean_paoi": 15.24949114819693
+        },
+        {
+          "replication": 2,
+          "seed": 74276829,
+          "average_aoi": 13.69382508633139,
+          "mean_paoi": 14.58243487842473
+        },
+        {
+          "replication": 3,
+          "seed": 74284748,
+          "average_aoi": 12.72395891416743,
+          "mean_paoi": 13.59768746469101
+        },
+        {
+          "replication": 4,
+          "seed": 74292667,
+          "average_aoi": 13.4965878633925,
+          "mean_paoi": 14.36242198306939
+        },
+        {
+          "replication": 5,
+          "seed": 74300586,
+          "average_aoi": 12.23289042934742,
+          "mean_paoi": 13.06402260773153
+        },
+        {
+          "replication": 6,
+          "seed": 74308505,
+          "average_aoi": 12.4026822307466,
+          "mean_paoi": 13.24847749712446
+        },
+        {
+          "replication": 7,
+          "seed": 74316424,
+          "average_aoi": 13.76238107120903,
+          "mean_paoi": 14.63618659979989
+        }
+      ],
+      "average_aoi": {
+        "estimate": 13.249718211596988,
+        "half_width_95": 0.612719881548854
+      },
+      "mean_paoi": {
+        "estimate": 14.122793203992059,
+        "half_width_95": 0.6301523395779782
+      }
+    },
+    "c=3|beta=0.700|rho=0.100": {
+      "c": 3,
+      "beta": 0.7,
+      "rho": 0.1,
+      "lambda": 0.15000000000000002,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 75260994,
+          "average_aoi": 7.822315610958973,
+          "mean_paoi": 8.253945930094453
+        },
+        {
+          "replication": 1,
+          "seed": 75268913,
+          "average_aoi": 7.897123533584806,
+          "mean_paoi": 8.312297017866715
+        },
+        {
+          "replication": 2,
+          "seed": 75276832,
+          "average_aoi": 7.747931998332738,
+          "mean_paoi": 8.177744348161319
+        },
+        {
+          "replication": 3,
+          "seed": 75284751,
+          "average_aoi": 7.752430570719371,
+          "mean_paoi": 8.259425755427644
+        },
+        {
+          "replication": 4,
+          "seed": 75292670,
+          "average_aoi": 7.924685434512202,
+          "mean_paoi": 8.328540037102291
+        },
+        {
+          "replication": 5,
+          "seed": 75300589,
+          "average_aoi": 7.900005954567857,
+          "mean_paoi": 8.312333762730544
+        },
+        {
+          "replication": 6,
+          "seed": 75308508,
+          "average_aoi": 7.740160395705619,
+          "mean_paoi": 8.194080013668092
+        },
+        {
+          "replication": 7,
+          "seed": 75316427,
+          "average_aoi": 7.872712884919427,
+          "mean_paoi": 8.241506139646926
+        }
+      ],
+      "average_aoi": {
+        "estimate": 7.832170797912624,
+        "half_width_95": 0.06401416007858839
+      },
+      "mean_paoi": {
+        "estimate": 8.259984125587248,
+        "half_width_95": 0.04650687605955322
+      }
+    },
+    "c=3|beta=0.700|rho=0.300": {
+      "c": 3,
+      "beta": 0.7,
+      "rho": 0.3,
+      "lambda": 0.44999999999999996,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 76260997,
+          "average_aoi": 3.408908072832785,
+          "mean_paoi": 3.855747178647301
+        },
+        {
+          "replication": 1,
+          "seed": 76268916,
+          "average_aoi": 3.42587401224115,
+          "mean_paoi": 3.856367634184844
+        },
+        {
+          "replication": 2,
+          "seed": 76276835,
+          "average_aoi": 3.435714633883285,
+          "mean_paoi": 3.860404916864471
+        },
+        {
+          "replication": 3,
+          "seed": 76284754,
+          "average_aoi": 3.440406992982287,
+          "mean_paoi": 3.861792130157283
+        },
+        {
+          "replication": 4,
+          "seed": 76292673,
+          "average_aoi": 3.453272088817535,
+          "mean_paoi": 3.874822610975933
+        },
+        {
+          "replication": 5,
+          "seed": 76300592,
+          "average_aoi": 3.437698640902193,
+          "mean_paoi": 3.869955949289593
+        },
+        {
+          "replication": 6,
+          "seed": 76308511,
+          "average_aoi": 3.44995646936596,
+          "mean_paoi": 3.878171956452789
+        },
+        {
+          "replication": 7,
+          "seed": 76316430,
+          "average_aoi": 3.425612188356637,
+          "mean_paoi": 3.869899387629765
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.434680387422729,
+        "half_width_95": 0.012015706354481523
+      },
+      "mean_paoi": {
+        "estimate": 3.8658952205252475,
+        "half_width_95": 0.007091591214300833
+      }
+    },
+    "c=3|beta=0.700|rho=0.500": {
+      "c": 3,
+      "beta": 0.7,
+      "rho": 0.5,
+      "lambda": 0.75,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 77261000,
+          "average_aoi": 2.84895267645377,
+          "mean_paoi": 3.32011795560163
+        },
+        {
+          "replication": 1,
+          "seed": 77268919,
+          "average_aoi": 2.839512042673593,
+          "mean_paoi": 3.311951106367075
+        },
+        {
+          "replication": 2,
+          "seed": 77276838,
+          "average_aoi": 2.845738171196242,
+          "mean_paoi": 3.321085018908181
+        },
+        {
+          "replication": 3,
+          "seed": 77284757,
+          "average_aoi": 2.853847156604019,
+          "mean_paoi": 3.331627855673552
+        },
+        {
+          "replication": 4,
+          "seed": 77292676,
+          "average_aoi": 2.852346956341719,
+          "mean_paoi": 3.324453277875671
+        },
+        {
+          "replication": 5,
+          "seed": 77300595,
+          "average_aoi": 2.820407599507087,
+          "mean_paoi": 3.290291171002852
+        },
+        {
+          "replication": 6,
+          "seed": 77308514,
+          "average_aoi": 2.842538402351687,
+          "mean_paoi": 3.315767223932558
+        },
+        {
+          "replication": 7,
+          "seed": 77316433,
+          "average_aoi": 2.8351653020708,
+          "mean_paoi": 3.300133536660396
+        }
+      ],
+      "average_aoi": {
+        "estimate": 2.8423135383998646,
+        "half_width_95": 0.0090945116191414
+      },
+      "mean_paoi": {
+        "estimate": 3.314428393252739,
+        "half_width_95": 0.011251414036569454
+      }
+    },
+    "c=3|beta=0.700|rho=0.700": {
+      "c": 3,
+      "beta": 0.7,
+      "rho": 0.7,
+      "lambda": 1.0499999999999998,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 78261003,
+          "average_aoi": 3.366404234083517,
+          "mean_paoi": 3.89236033079798
+        },
+        {
+          "replication": 1,
+          "seed": 78268922,
+          "average_aoi": 3.488186475453676,
+          "mean_paoi": 4.025450137808422
+        },
+        {
+          "replication": 2,
+          "seed": 78276841,
+          "average_aoi": 3.358163898440445,
+          "mean_paoi": 3.893650163477745
+        },
+        {
+          "replication": 3,
+          "seed": 78284760,
+          "average_aoi": 3.454134284566642,
+          "mean_paoi": 3.991662301130054
+        },
+        {
+          "replication": 4,
+          "seed": 78292679,
+          "average_aoi": 3.402639494922071,
+          "mean_paoi": 3.93770664731593
+        },
+        {
+          "replication": 5,
+          "seed": 78300598,
+          "average_aoi": 3.47959232401998,
+          "mean_paoi": 4.021713948157758
+        },
+        {
+          "replication": 6,
+          "seed": 78308517,
+          "average_aoi": 3.49729858117522,
+          "mean_paoi": 4.035287793033859
+        },
+        {
+          "replication": 7,
+          "seed": 78316436,
+          "average_aoi": 3.465286870052126,
+          "mean_paoi": 4.002584985836118
+        }
+      ],
+      "average_aoi": {
+        "estimate": 3.43896327033921,
+        "half_width_95": 0.046346153712912
+      },
+      "mean_paoi": {
+        "estimate": 3.9750520384447334,
+        "half_width_95": 0.0491949775182824
+      }
+    },
+    "c=3|beta=0.700|rho=0.900": {
+      "c": 3,
+      "beta": 0.7,
+      "rho": 0.9,
+      "lambda": 1.35,
+      "replications": [
+        {
+          "replication": 0,
+          "seed": 79261006,
+          "average_aoi": 8.668574293038807,
+          "mean_paoi": 9.26977771170006
+        },
+        {
+          "replication": 1,
+          "seed": 79268925,
+          "average_aoi": 8.511035825913021,
+          "mean_paoi": 9.134967392952605
+        },
+        {
+          "replication": 2,
+          "seed": 79276844,
+          "average_aoi": 9.13875523037278,
+          "mean_paoi": 9.790687241019251
+        },
+        {
+          "replication": 3,
+          "seed": 79284763,
+          "average_aoi": 9.366263526816468,
+          "mean_paoi": 10.00106062172001
+        },
+        {
+          "replication": 4,
+          "seed": 79292682,
+          "average_aoi": 8.505537936324291,
+          "mean_paoi": 9.11403386851862
+        },
+        {
+          "replication": 5,
+          "seed": 79300601,
+          "average_aoi": 8.78331101477713,
+          "mean_paoi": 9.396136062938046
+        },
+        {
+          "replication": 6,
+          "seed": 79308520,
+          "average_aoi": 9.377814236038493,
+          "mean_paoi": 10.05048401456977
+        },
+        {
+          "replication": 7,
+          "seed": 79316439,
+          "average_aoi": 9.253331113500927,
+          "mean_paoi": 9.862747558808966
+        }
+      ],
+      "average_aoi": {
+        "estimate": 8.95057789709774,
+        "half_width_95": 0.3129950955667221
+      },
+      "mean_paoi": {
+        "estimate": 9.577486809028416,
+        "half_width_95": 0.3265766436217968
+      }
+    }
+  }
+}

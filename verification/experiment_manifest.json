@@ -1,0 +1,250 @@
+{
+  "status": "executed_and_passed",
+  "created": "2026-12-11T17:39:14.293086-07:00",
+  "question": "Does the GitHub-ready package reproduce the verified paper figures and original MC data?",
+  "source_files_and_versions": {
+    "release": "1.0.0",
+    "hashes": "verification/source_hashes.json",
+    "exact_module": "Preserved byte for byte from the previously verified evaluator"
+  },
+  "data_provenance": "Original Figure 2 and Figure 3 replication JSON, preserved byte for byte; all seeds included",
+  "model_and_metric_definition": {
+    "model": "Independent exponential up/down M/M/c shared queue with literal head return and single-copy dispatch",
+    "AAoI": "Exact integral of time-varying age divided by measurement duration",
+    "PAoI": "Mean age immediately before informative deliveries",
+    "p_I": "Informative deliveries divided by all deliveries"
+  },
+  "units_and_event_order": "Rates are inverse simulation time. Integrate through next event or terminal boundary, apply one event, immediately dispatch waiting HoL updates.",
+  "initialization_and_terminal_rule": "Empty queue, all servers up, virtual monitor timestamp zero; discard warm-up; integrate final partial interval; do not process events after measurement end.",
+  "parameters": {
+    "figures_mu": 1.0,
+    "figure2_cases": 60,
+    "figure3_cases": 64,
+    "paper_conditions": "See README Figure 2/Figure 3 table"
+  },
+  "baselines_and_information_constraints": [
+    "Fully reliable beta=0 common-queue servers",
+    "Matched rho for Figure 2 and Figure 3(a),(c)",
+    "Fixed lambda=.3 for Figure 3(b)",
+    "No predictive or age-aware dispatch"
+  ],
+  "train_validation_test_split": "Not applicable to this queueing study; no trained policy",
+  "seeds_and_pairing": {
+    "figure2_seed_base": 20260829,
+    "figure3_seed_base": 20260830,
+    "rule": "seed_base + 1000003*case_index + 7919*replication_index",
+    "pairing": "Independent run-level estimates; not a paired policy experiment"
+  },
+  "replications_and_sampling_unit": {
+    "per_case": 8,
+    "figure_runs": 992,
+    "unit": "Whole independent simulation run"
+  },
+  "warmup_or_finite_horizon_convention": {
+    "warmup": 1000,
+    "measurement_duration": 150000,
+    "mu": 1
+  },
+  "uncertainty_method": "95% Student-t intervals over independent run estimates, 7 degrees of freedom",
+  "environment_and_dependencies": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "commands_executed": [
+    "python simulation_backend.py",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m unittest discover -s tests -p \"test_*.py\" -v",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python simulate.py --c 2 --lambda 0.7 --mu 1 --beta 0.3 --gamma 0.7 --replications 8 --output outputs/single_case.json",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg python generate_fig2.py --recompute --workers 4",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg python generate_fig3.py --recompute --workers 4",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python validate.py --compare-recomputed outputs --output verification/validation_report.json",
+    "Clean extracted directory, CXX intentionally unavailable: python generate_fig2.py and python generate_fig3.py (both succeeded from reference data)"
+  ],
+  "checks_passed": [
+    "Seven unit benchmark tests",
+    "All 992 freshly regenerated figure replications match original values exactly",
+    "All saved means and 95% CI widths reproduce exactly",
+    "21 quoted numerical claims match printed precision",
+    "21 cases agree with a separate implementation",
+    "Exact module and reference MC JSON byte hashes unchanged",
+    "Figures visually inspected",
+    "Clean extracted directory regenerates both figures without compiler",
+    "Paths containing spaces supported in the clean-directory check",
+    "All local Markdown links resolve"
+  ],
+  "checks_failed_or_not_run": [
+    "No failures in executed checks",
+    "Native Windows/macOS execution not run in this Linux environment",
+    "Optional validate.py --replay command was not separately run; all 992 runs were instead executed through both figure scripts and compared using --compare-recomputed"
+  ],
+  "outputs": [
+    "verification/validation_report.json",
+    "verification/mc_comparisons.csv",
+    "figures/fig2_three_panel.pdf",
+    "figures/fig2_three_panel.png",
+    "figures/fig3_complementary.pdf",
+    "figures/fig3_complementary.png"
+  ],
+  "runtime": {
+    "validation_seconds": 6.246239811999885,
+    "single_case_seconds": 0.04663836899999296,
+    "full_figure_runs": "Executed successfully; combined runtime not separately recorded"
+  },
+  "claim_to_output_map": [
+    {
+      "claim": "AAoI gain c=2 to 3 (%)",
+      "reported": 30.5,
+      "recomputed": 30.477377566586348,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "PAoI gain c=2 to 3 (%)",
+      "reported": 29.4,
+      "recomputed": 29.425401038883336,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "average_aoi unreliable penalty c=2 (%)",
+      "reported": 51.8,
+      "recomputed": 51.77008241636877,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "mean_paoi unreliable penalty c=2 (%)",
+      "reported": 49.9,
+      "recomputed": 49.889588870874775,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "average_aoi unreliable penalty c=3 (%)",
+      "reported": 44.2,
+      "recomputed": 44.21231041656736,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "mean_paoi unreliable penalty c=3 (%)",
+      "reported": 42.5,
+      "recomputed": 42.454425762457134,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=1 (%)",
+      "reported": 92,
+      "recomputed": 91.63104461661155,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=2 (%)",
+      "reported": 82,
+      "recomputed": 81.73538732697617,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=3 (%)",
+      "reported": 73,
+      "recomputed": 73.40376134784319,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI switching gain c=1 (%)",
+      "reported": 62.1,
+      "recomputed": 62.102857142853225,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI switching gain c=2 (%)",
+      "reported": 47.1,
+      "recomputed": 47.05231060760117,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI switching gain c=3 (%)",
+      "reported": 36.4,
+      "recomputed": 36.3560023955959,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI redundancy gain 1 to 2 a=0.5 (%)",
+      "reported": 46.1,
+      "recomputed": 46.10113210280604,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI redundancy gain 2 to 6 a=0.5 (%)",
+      "reported": 16.9,
+      "recomputed": 16.92665162262751,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI redundancy gain 1 to 2 a=0.9 (%)",
+      "reported": 10.7,
+      "recomputed": 10.717934501259949,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "AAoI redundancy gain 2 to 6 a=0.9 (%)",
+      "reported": 1.2,
+      "recomputed": 1.2420486548874665,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "Unreliable p_I c=2 rho=.9",
+      "reported": 0.785,
+      "recomputed": 0.7854470696626964,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "Reliable p_I c=2 rho=.9",
+      "reported": 0.755,
+      "recomputed": 0.7546992481203064,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "Unreliable p_I c=3 rho=.9",
+      "reported": 0.68,
+      "recomputed": 0.6797388090834675,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "Reliable p_I c=3 rho=.9",
+      "reported": 0.636,
+      "recomputed": 0.6355518595467091,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    },
+    {
+      "claim": "Figure 2 maximum plotted discrepancy (%)",
+      "reported": 3.51,
+      "recomputed": 3.505943051185144,
+      "matched": true,
+      "output": "verification/validation_report.json"
+    }
+  ],
+  "limitations": [
+    "Model assumes homogeneous exponential service and independent memoryless outages with instantaneous detection and redispatch",
+    "No replication, correlated outages or adaptive adversary",
+    "Fixed-seed bitwise identity across different C++ standard libraries is not guaranteed"
+  ]
+}

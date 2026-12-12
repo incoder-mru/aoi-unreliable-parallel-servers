@@ -1,0 +1,195 @@
+{
+  "status": "passed",
+  "reference_cases": 124,
+  "reference_replications": 992,
+  "maximum_recomputed_mean_or_ci_difference": 0.0,
+  "maximum_matrix_and_tail_errors": {
+    "R_residual": 1.0658141036401503e-13,
+    "boundary_residual": 6.461151058623216e-14,
+    "normalization_error": 4.440892098500626e-16,
+    "environment_error": 2.020605904817785e-14,
+    "throughput_error": 8.604228440844963e-13,
+    "K_stochastic_error": 5.551115123125783e-16,
+    "C_Stein_residual": 3.552713678800501e-15,
+    "W_Stein_residual": 5.684341886080802e-14,
+    "direct_tail_error": 2.05702122002549e-12
+  },
+  "limiting_case_evaluations": 20,
+  "boundary_states_c2": {
+    "AAoI": 22,
+    "PAoI": 28
+  },
+  "independent_exact_checks": {
+    "cases": 21,
+    "maximum_difference": 7.464606710527733e-11
+  },
+  "numerical_claims": [
+    {
+      "claim": "AAoI gain c=2 to 3 (%)",
+      "reported": 30.5,
+      "recomputed": 30.477377566586348,
+      "matches": true
+    },
+    {
+      "claim": "PAoI gain c=2 to 3 (%)",
+      "reported": 29.4,
+      "recomputed": 29.425401038883336,
+      "matches": true
+    },
+    {
+      "claim": "average_aoi unreliable penalty c=2 (%)",
+      "reported": 51.8,
+      "recomputed": 51.77008241636877,
+      "matches": true
+    },
+    {
+      "claim": "mean_paoi unreliable penalty c=2 (%)",
+      "reported": 49.9,
+      "recomputed": 49.889588870874775,
+      "matches": true
+    },
+    {
+      "claim": "average_aoi unreliable penalty c=3 (%)",
+      "reported": 44.2,
+      "recomputed": 44.21231041656736,
+      "matches": true
+    },
+    {
+      "claim": "mean_paoi unreliable penalty c=3 (%)",
+      "reported": 42.5,
+      "recomputed": 42.454425762457134,
+      "matches": true
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=1 (%)",
+      "reported": 92,
+      "recomputed": 91.63104461661155,
+      "matches": true
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=2 (%)",
+      "reported": 82,
+      "recomputed": 81.73538732697617,
+      "matches": true
+    },
+    {
+      "claim": "AAoI beta=.1 to .7 penalty c=3 (%)",
+      "reported": 73,
+      "recomputed": 73.40376134784319,
+      "matches": true
+    },
+    {
+      "claim": "AAoI switching gain c=1 (%)",
+      "reported": 62.1,
+      "recomputed": 62.102857142853225,
+      "matches": true
+    },
+    {
+      "claim": "AAoI switching gain c=2 (%)",
+      "reported": 47.1,
+      "recomputed": 47.05231060760117,
+      "matches": true
+    },
+    {
+      "claim": "AAoI switching gain c=3 (%)",
+      "reported": 36.4,
+      "recomputed": 36.3560023955959,
+      "matches": true
+    },
+    {
+      "claim": "AAoI redundancy gain 1 to 2 a=0.5 (%)",
+      "reported": 46.1,
+      "recomputed": 46.10113210280604,
+      "matches": true
+    },
+    {
+      "claim": "AAoI redundancy gain 2 to 6 a=0.5 (%)",
+      "reported": 16.9,
+      "recomputed": 16.92665162262751,
+      "matches": true
+    },
+    {
+      "claim": "AAoI redundancy gain 1 to 2 a=0.9 (%)",
+      "reported": 10.7,
+      "recomputed": 10.717934501259949,
+      "matches": true
+    },
+    {
+      "claim": "AAoI redundancy gain 2 to 6 a=0.9 (%)",
+      "reported": 1.2,
+      "recomputed": 1.2420486548874665,
+      "matches": true
+    },
+    {
+      "claim": "Unreliable p_I c=2 rho=.9",
+      "reported": 0.785,
+      "recomputed": 0.7854470696626964,
+      "matches": true
+    },
+    {
+      "claim": "Reliable p_I c=2 rho=.9",
+      "reported": 0.755,
+      "recomputed": 0.7546992481203064,
+      "matches": true
+    },
+    {
+      "claim": "Unreliable p_I c=3 rho=.9",
+      "reported": 0.68,
+      "recomputed": 0.6797388090834675,
+      "matches": true
+    },
+    {
+      "claim": "Reliable p_I c=3 rho=.9",
+      "reported": 0.636,
+      "recomputed": 0.6355518595467091,
+      "matches": true
+    },
+    {
+      "claim": "Figure 2 maximum plotted discrepancy (%)",
+      "reported": 3.51,
+      "recomputed": 3.505943051185144,
+      "matches": true
+    }
+  ],
+  "plots": {
+    "fig2": {
+      "plotted_comparisons": 105,
+      "ci_contains_exact": 102,
+      "maximum_discrepancy": {
+        "figure": "fig2",
+        "case": "c=2|beta=0.300|rho=0.900",
+        "metric": "average_aoi",
+        "exact": 9.349177078816789,
+        "estimate": 9.67695390295456,
+        "half_width_95": 0.37948978168116587,
+        "relative_discrepancy_percent": 3.505943051185144,
+        "ci_contains_exact": true
+      }
+    },
+    "fig3": {
+      "plotted_comparisons": 72,
+      "ci_contains_exact": 69,
+      "maximum_discrepancy": {
+        "figure": "fig3",
+        "case": "c=1|lambda=0.35|mu=1|beta=0.03|gamma=0.07",
+        "metric": "average_aoi",
+        "exact": 13.392857142855283,
+        "estimate": 13.665349868636635,
+        "half_width_95": 0.28127723116785935,
+        "relative_discrepancy_percent": 2.0346123525010515,
+        "ci_contains_exact": true
+      }
+    }
+  },
+  "fresh_figure_simulations": {
+    "runs": 992,
+    "maximum_absolute_difference": 0.0,
+    "all_reference_values_reproduced": true
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5"
+  },
+  "elapsed_seconds": 6.246239811999885
+}

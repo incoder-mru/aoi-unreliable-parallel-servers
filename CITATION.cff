@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+type: software
+title: "Age of Information in Updating Systems With Unreliable Parallel Servers: Reproducibility Code"
+message: "If you use this code or its data, please cite the accompanying paper, Age of Information in Updating Systems With Unreliable Parallel Servers, by the authors listed below."
+version: 1.0.0
+authors:
+  - family-names: Dadlani
+    given-names: Aresh
+  - family-names: Kumar
+    given-names: Muthukrishnan Senthil
+  - family-names: Ardakanian
+    given-names: Omid
+  - family-names: Nikolaidis
+    given-names: Ioanis

@@ -1,0 +1,132 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha256": "b4a9cd11f4d15654eadf6470887898e45d479eacfed0521a671189f5ff410e15",
+    "bytes": 145
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "5ee50c4fe316609df9095b95dcee70ae601a1f59a49f2befcce6e042bf66d0b0",
+    "bytes": 238
+  },
+  {
+    "path": "CITATION.cff",
+    "sha256": "f385f65d33e6e6679131374a39a22385b94dfdca5f46d7f84c28f9d3025f0654",
+    "bytes": 560
+  },
+  {
+    "path": "README.md",
+    "sha256": "91faa5497909bfc37cda2881a259a784488e5f335f7d3a74534ca139c9734c62",
+    "bytes": 12956
+  },
+  {
+    "path": "aoi_matrices.py",
+    "sha256": "cf468bf9eb0b8d0194e9cd5fcb7e991b87eb94447c5a360c85635545275cee13",
+    "bytes": 10377
+  },
+  {
+    "path": "aoi_simulator.cpp",
+    "sha256": "f50868de12c43902bbda195deacf3bb2826781bee88042f0afb31a100982b006",
+    "bytes": 5058
+  },
+  {
+    "path": "data/fig2_mc_results.json",
+    "sha256": "860198064de25023994d00553e0cddf850b7faf44c370c810151d75e8b185cd5",
+    "bytes": 100861
+  },
+  {
+    "path": "data/fig3_mc_results.json",
+    "sha256": "e22fc1e2859524d2a37626b105f50d6169500df96981150ca449e6d3e9e60d2a",
+    "bytes": 216820
+  },
+  {
+    "path": "data/fig3_validation_report.json",
+    "sha256": "8f34ba05c5578e70a122a82fbceb9403f4934c615b3dc6ac2d3004af63c33b52",
+    "bytes": 28608
+  },
+  {
+    "path": "docs/GITHUB_SETUP.md",
+    "sha256": "de910d75ad9c012319809806ca8c7ecf950c71124553fa7192c2f11225725fd4",
+    "bytes": 4957
+  },
+  {
+    "path": "docs/PROVENANCE.md",
+    "sha256": "fcd331ad39ef6a834b5d8be3ecc514f0bdcbbe504d9823bdc25188f0ab092225",
+    "bytes": 3004
+  },
+  {
+    "path": "figures/fig2_three_panel.pdf",
+    "sha256": "e7f3747d034e278f18d55a10abde722c7a260f2df39f638842c3340e3f3ed9e5",
+    "bytes": 30328
+  },
+  {
+    "path": "figures/fig2_three_panel.png",
+    "sha256": "883e9f751f6b2d0bba7406197ec0afffa6e89e0a86294ed908c5105bfbcd0014",
+    "bytes": 432105
+  },
+  {
+    "path": "figures/fig3_complementary.pdf",
+    "sha256": "e000be06daaa143d1fd34538417e537ed5307440946fbabf09160f1898ba5571",
+    "bytes": 26109
+  },
+  {
+    "path": "figures/fig3_complementary.png",
+    "sha256": "2d482c069ed80b5d16fad950e2a3a533aba55568c057e5292365f50e3c633195",
+    "bytes": 428392
+  },
+  {
+    "path": "generate_fig2.py",
+    "sha256": "430acb2e5e5441a3165b974c5fe6ea74b4ef3add07de3a181d4f61c1c29606fb",
+    "bytes": 15306
+  },
+  {
+    "path": "generate_fig3.py",
+    "sha256": "3d67f28766073bde2d08c46f60ef8cc968e85bad1ed4f6ef75c97efc06e48bb1",
+    "bytes": 32124
+  },
+  {
+    "path": "requirements-tested.txt",
+    "sha256": "6a5aefeb31b2421395ef03594b7107cefef62b3ebdf894cdf4cd40f6b6d815cf",
+    "bytes": 181
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "918080dd0563866316e2e00c785771a10801b86a8f388a191541e8de22e0e419",
+    "bytes": 49
+  },
+  {
+    "path": "simulate.py",
+    "sha256": "4ee329f5cc8060344308615fd6fb6e43bf2316596a5bee460498caa70bbb8dee",
+    "bytes": 4981
+  },
+  {
+    "path": "simulation_backend.py",
+    "sha256": "e856cdaf6ecba824c74c55bcf4086383f8d1d7761e492566078c0e53d10900e2",
+    "bytes": 3040
+  },
+  {
+    "path": "tests/independent_exact.py",
+    "sha256": "7d3133d00bb0b308fcb2a6e4b1ebdba60ae9fd147a3e35756408ecd4d8518c30",
+    "bytes": 12139
+  },
+  {
+    "path": "tests/test_model.py",
+    "sha256": "767bff2ebf4e7d6d0340ff6a0c732a2abf51afa47f215e2399534f3b324ed58f",
+    "bytes": 2892
+  },
+  {
+    "path": "validate.py",
+    "sha256": "c46e6a4cc6b698bc71c7676b2eb910f782f604a8861e0e8579a294d2b2eafd7b",
+    "bytes": 11621
+  },
+  {
+    "path": "verification/mc_comparisons.csv",
+    "sha256": "27e3c31ae8d7b7abc9c45727e6eadb20ea19a93eda79f85c3fcfee9a2d4a79f4",
+    "bytes": 41154
+  },
+  {
+    "path": "verification/validation_report.json",
+    "sha256": "8343f1b3b90fdfd87d7097fca350ec6186d131b3fc2685a46add8cd14a51ce32",
+    "bytes": 5174
+  }
+]

@@ -1,0 +1,5 @@
+# Exact versions used for the verification delivered with this repository.
+# Use requirements.txt for a less restrictive installation.
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
